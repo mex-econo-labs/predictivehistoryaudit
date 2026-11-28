@@ -1,4 +1,6 @@
-# Geopolitical Briefing: State of the World as of November 28, 2026
+# Geopolitical Briefing: State of the World as of November 29, 2026
+
+Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through November 28, 2026. **Last updated: November 29, 2026** (**Day 277**, incorporating the **November 28** data cycle — project **Day 276**; GlobalSecurity's **Day 274**; **closure Day 273**; **ceasefire Day 235**, breached-not-cancelled. ON IRAN'S NAVY DAY CENTCOM PUBLICLY CALLS THE IRANIAN NAVY'S TANKER-RECAPTURE, LINCOLN-HIT AND TOLL CLAIMS A 'FABRICATED LIE' AND SAYS 'IRAN NO LONGER HAS A NAVY,' WHILE TEHRAN ADDS THREE MORE UNNAMED MINE CLAIMS AND TIES REOPENING HORMUZ TO ITS OWN CONDITIONS; THERE IS NO NEW DISABLING AND NO STRIKE ON IRAN; THE 'EXTRA CARRIER' PROVES TO BE ROOSEVELT AND LINCOLN IS HOME; BOXER DRILLS ROUTINELY IN THE 5TH FLEET AND THERE ARE ZERO GROUND TROOPS ON DAY 276; THE HOUTHIS CLAIM STRIKES ON RIYADH'S AIRPORT AND THE HAWIYAH GAS PLANT AS THE COALITION INTERCEPTS AND RETALIATES; BRENT IS CARRIED AT $95.44 INTO SUNDAY'S OPEC+ MEETING; RUSSIA'S WARNED MASSIVE STRIKE STILL HAS NOT COME AS UKRAINE HITS THE SAMARA AND NURLINO PUMPING STATIONS AND KYIV BANS REPORTING OF INFRASTRUCTURE DAMAGE; TAIWAN'S LOCAL ELECTIONS END KMT 11, DPP 10; VENEZUELA CREATES A DRONE COMMAND AND THE OAS CONVENES THE TIAR ORGAN)
 
 Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through November 27, 2026. **Last updated: November 28, 2026** (**Day 276**, incorporating the **November 27** data cycle — project **Day 275**; GlobalSecurity's **Day 273**; **closure Day 272**; **ceasefire Day 234**, breached-not-cancelled. A US AIRCRAFT DISABLES THE CHINESE-OWNED BULK CARRIER PACIFIC ARCHER AFTER IT LEAVES BANDAR ABBAS — THE SIXTH SHIP DISABLED SINCE JULY — AS TEHRAN VOWS THE BLOCKADE 'WILL NOT REMAIN' AND ITS NAVY CLAIMS, WITHOUT NAMING A VESSEL, TO HAVE RECAPTURED TWO US-SEIZED TANKERS; KUWAIT SUMMONS IRAN'S AMBASSADOR AND ROME OPENS A MURDER PROBE; THE PRESIDENT SAYS VICTORY WILL COME 'WHENEVER I WANT IT' AND NAMES PICKAXE MOUNTAIN AS A TARGET; THE RELIEF AMPHIBIOUS GROUP IS STILL IN THE 7TH FLEET AND THERE ARE ZERO GROUND TROOPS ON DAY 275; BRENT SETTLES AT $95.44 WITH ITS FIRST WEEKLY GAIN IN NOVEMBER; RUSSIA'S WARNED MASSIVE STRIKE HAS NOT COME AND ZELENSKY CONCEDES THE LIBYA STRIKE WAS UNCOORDINATED; REUTERS REPORTS A US TREASURY BRIDGE LOAN FOR VENEZUELA; 30 PLA AIRCRAFT SURGE ON TAIWAN'S ELECTION EVE; PYONGYANG CALLS A YEAR-END PLENUM AND HAILS 'ALLIANCE RELATIONS' WITH MOSCOW)
 
@@ -35,6 +37,8 @@ Compiled for evaluation of mid-2024 predictions. All information sourced from pu
 Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through October 20, 2026. **Last updated: October 21, 2026** (**Day 237**, incorporating the **October 20** data cycle — GlobalSecurity’s **Day 235**. **THE FIRST REPORTED TEXT OF THIS WAR SAID TO CARRY PRELIMINARY ASSENT FROM BOTH CAPITALS ARRIVED ON THE SAME DAY TEHRAN DENIED ANY NUCLEAR NEGOTIATION EXISTS.** **QATAR AND PAKISTAN** tabled a **compromise proposal** — a **confidential, unannounced IAEA visit** to Iranian nuclear sites against **Tehran receiving the interest on its $6 billion of frozen assets held in Qatar** — delivered in Tehran by **FIELD MARSHAL ASIM MUNIR** on his **fifth visit since the April ceasefire**, reported to carry **American approval and prior Iranian approval**, **unsigned and unconfirmed by either government**; hours earlier **ESMAIL BAGHAEI** said **“WE HAVE NOT ENTERED NUCLEAR NEGOTIATIONS WITH THE AMERICAN SIDE,”** called the idea the US could strike without retaliation an **“illusion,”** and promised a response **“equal in force”** at minimum. **REUTERS**, on **three senior Iranian officials**, reported that Tehran has **deliberately prolonged the talks to weaken the President before 3 November** and is **“preparing for renewed Israeli and US attacks, not for a deal.”** **TRUMP**, in the Oval Office: **“which way do we want to win? Do we want to win the nice way or the not nice way?”** — and he **asked European governments for help and was refused**. **HEGSETH** flew **unannounced to OVDA AIR BASE** for **about thirty minutes with NETANYAHU**, **Emirati representatives present**, on the **“potential resumption of major military operations”**; **NETANYAHU** named **“the elimination of the Iranian regime”** as the **primary objective** and named no force; **VANCE declined to endorse him**. On the water the **IRGC mine claim grew from two hulls to three within one day with no ship’s name**, against **UKMTO’s single undamaged-tanker incident 121 nautical miles east of Duqm — outside the Strait**; an **MQ-9 claim** was called **false** by a US official; **IRGC spokesman HOSSEIN MOJABI** threatened the **Gulf’s undersea internet cables** and said **“new weapons will be unveiled.”** The measurement moved in one place and it undermines the rest: **61 of 174 screened tankers running AIS-dark, about 35 percent, up from 38 hulls**, which makes the same feed’s **4-transit print a floor**. The **IMO** put **6,000 seafarers on about 400 vessels stranded**, a **“double blockade,”** **113 incidents and 24 mariners killed** against **UKMTO’s 135 and 76** — which **partly withdraws this briefing’s demotion of the 400 figure one cycle ago, a scope error**. **BRITAIN** committed **RAF Typhoons to defensive counter-air missions over Saudi cities**, plus an **A400M**, **advisers** and **refuelling**, with the **Ministry of Defence stating British jets will not conduct offensive strikes** — the **second European commitment to the Peninsula after France at Yanbu, in the same cycle the President said Europe refused him against Iran**. **BRENT fractured across $3.69, $109.16 to $112.85**, the feeds split on the sign, and for the first time since 15 October the move was attributed to **Gulf events** rather than to Russia policy. The United States made its **first domestic appropriation caused by the Strait**: an **$8 billion USDA Harvest Fuel Relief Program** announced in a **Kansas campaign speech**, after retail diesel hit a record **$6.50 a gallon in September**. **THE GROUND CORRECTION:** the previous cycle’s claim that **“both American amphibious big decks remain west of the international date line” is WITHDRAWN** — there are **three deployed big decks** and **USS BOXER (LHD-4) with USS COMSTOCK, USS PORTLAND and the 11TH MEU is in the ARABIAN SEA and has been since July**, idle for **237 days**, which **strengthens the ground negative by removing capability as an explanation**. Pentagon toll **unchanged at 21 and 865**. **43rd silent period ashore; Kharg operationally null a 42nd cycle; Closure Day 234; ZERO US GROUND TROOPS IN IRAN, DAY 237.**)
 
 
+> **Daily update — November 29, 2026 (Day 277; November 28 data cycle — project Day 276; GlobalSecurity Day 274; closure Day 273).** **A war of claims on Navy Day.** **CENTCOM** answered the Iranian Navy point by point on X: the recapture of two US-seized tankers is “another fabricated lie”; “Iran no longer has a navy”; USS Abraham Lincoln was “never struck” and “safely returned to the United States last month”; US and partner forces “do control the Strait of Hormuz,” and there is no toll. No ship was disabled and no strike on Iran was reported. **Tehran** claimed three more mined tankers (Khasab entrance; east of Hormuz; one of three AIS-dark tankers), a drone downed over the strait and naval “escorts” for blockade-runners — all unverified — and Army chief **Hatami** said Hormuz stays closed “until Iran's conditions are fulfilled.” Iran's envoy to Pakistan said the Pakistan–Qatar channel continues but has slowed. The President's “extra aircraft carrier” proves to be **Roosevelt**, announced by CENTCOM on 16 November; **Boxer** ran routine LCAC drills in the 5th Fleet; the Makin Island relief is still in the 7th Fleet; zero ground troops. The **Houthis** claimed five operations including Riyadh's airport and the Hawiyah gas plant; the coalition intercepted a cruise missile toward Riyadh and struck back. Iraq's NSA was in Tehran as Iranian officials warned Baghdad; Netanyahu offered Eisenkot the first turn as prime minister; the Washington Post reported Iran used Starlink to steer drones (Pentagon: “not aware”). **Markets** were shut: Brent $95.44 carried, February $90.84; OPEC+ meets Sunday. **Russia-Ukraine:** 162 drones and no missiles overnight, then jet-drone waves hit a Kyiv infrastructure site; 27 November deaths revised to at least 15; Ukraine hit the Samara and Nurlino oil pumping stations; a decree bans reporting of infrastructure damage. **Elsewhere:** Taiwan's local elections ended KMT 11, DPP 10, with Chiang Wan-an re-elected in Taipei and Beijing silent; Venezuela created a FANB drone command and the OAS convened the TIAR organ on narco-terror; Cuba drafted a VAT; Seoul's NIS is “monitoring” reports of another Kim trip to China.
+>
 > **Daily update — November 28, 2026 (Day 276; November 27 data cycle — project Day 275; GlobalSecurity Day 273; closure Day 272).** **The blockade bites; Tehran answers with claims.** CENTCOM said a US aircraft struck the stern of the Palau-flagged, Chinese-owned bulk carrier **Pacific Archer** in the Gulf of Oman on 26 November after it left Bandar Abbas, disabling it — the sixth ship disabled since July, with 158 redirected. **Mokhber** said Iran will neither reopen Hormuz “nor … allow the blockade to remain”; the **Navy** claimed commandos “reclaimed” two US-seized tankers (no vessel named; the US has announced no seizure since April); the **IRGC** claimed another mined tanker off Umm al-Ghanam (no UKMTO notice). **Kuwait** summoned Iran's ambassador; **Rome** opened a murder investigation; Italy's FM said Iranian manufacture does not prove Iranian launch. The **President** said victory will come “whenever I want it,” spoke of an “extra aircraft carrier” (unconfirmed) and said the US would “absolutely hit Pickaxe Mountain” if strikes resume. The **Makin Island ARG** was still in the 7th Fleet; zero ground troops. **Brent** settled $95.44, its first weekly gain in November; OPEC+ meets 29 November. **Russia-Ukraine:** 155 drones and no missiles struck rail and power; at least 6 killed; Ukraine hit the Yefremov rocket-fuel binder plant; **Zelensky** told Meloni the Libya strike was “without prior coordination”; the President's posted Trump–Rutte text added Ukraine to the “expand the war” warning. **Elsewhere:** Reuters reported a US Treasury stabilisation-fund bridge for Venezuela's IDB arrears (Qatar for CAF); Cuba's peak outage was 1,689 MW; 30 PLA aircraft, 26 across the median line, flew a “joint combat readiness patrol” on Taiwan's election eve; Pyongyang called a late-December plenum and signed an “alliance relations” protocol with Moscow.
 >
 > **Daily update — November 27, 2026 (Day 275; November 26 data cycle — project Day 274; GlobalSecurity Day 272; closure Day 271).** **Thanksgiving in the Gulf: deaths in Kuwait, a refinery halted in Jazan.** Drones struck a Kuwaiti air-defence detection station and killed two Italian Rheinmetall technicians; Kuwait invoked UNSCR 2817 and Article 51 and Italy said the drone was Iranian-made, while Tehran denied any operation, called it a “false flag” and offered a joint investigation. No US statement was located. A Houthi projectile killed a Nepali worker and halted some operations at Aramco's 400,000 b/d **Jazan refinery**; a CNN shipping source said **Ras Tanura's loadings** were suspended after the 25 November attack. The **IRGC** claimed two more tankers mined off Khasab, none named, while UKMTO's notices described projectile hits. **Israel's military** said it is ready to strike “without the Americans”; **Kushner** said “all options” remain and that he has met Iranians “several times.” No strike on Iran was acknowledged; Navy imagery placed Portland at Diego Garcia; zero ground troops on Day 274. **Brent settled $96.57.** **Russia-Ukraine:** Trump and Rutte warned Russia against actions that “expand the war”; Peskov said Kyiv is expanding it; Kushner praised Putin's “restraint”; Russia's drone-and-missile night killed at least six and hit two grain ships; the EU deferred its €45 billion loan to December. **Elsewhere:** Venezuela's Assembly will repeal the Simón Bolívar anti-sanctions law but has no deal on a new CNE; Cuba's Mariel 6 went idle for lack of fuel; Beijing said it “will continue doing what is necessary” on Section 301 without announcing countermeasures; Seoul said it “takes seriously” Kim's tactical-nuke expansion while Kim hosted a Russian minister on the day Ukraine claimed a DPRK munitions pause.
@@ -378,7 +382,29 @@ US troop levels in the Middle East remain **above 50,000**, roughly **10,000 abo
 
 *Monthly-pass sources: Council on Foreign Relations Global Conflict Tracker; CNN; Task & Purpose; National Security Journal; Kyiv Independent; UK Defence Journal; Newsweek; GlobalSecurity.org; ISW; DeepState; Al Jazeera; Manila Times; MercoPress; CP24; Latin America Reports; Washington Examiner; World Politics Review; Times of Israel; Israel National News; Pakistan Today; Middle East Eye; American Enterprise Institute China & Taiwan Update (July 2, 24, 31, 2026); NK News; The Washington Post; Spokesman-Review; RT; Military.com; War Resisters' International; Kurdistan24; CSIS; NPR; PBS NewsHour; CBS News; CNBC; House of Commons Library; Britannica; Bloomberg. Web-verified August 1, 2026.*
 
-## 1. US-Iran Military Actions — NOVEMBER 27 (DAY 275; GLOBALSECURITY DAY 273; CLOSURE DAY 272): A BLOCKADE-RUNNER DISABLED IN THE GULF OF OMAN; TEHRAN VOWS TO BREAK THE BLOCKADE AND CLAIMS A TANKER 'RECAPTURE'; KUWAIT SUMMONS IRAN'S ENVOY
+## 1. US-Iran Military Actions — NOVEMBER 28 (DAY 276; GLOBALSECURITY DAY 274; CLOSURE DAY 273): CENTCOM CALLS IRAN'S NAVY CLAIMS 'FABRICATED'; NAVY DAY BRINGS MORE UNVERIFIED MINE CLAIMS; NO NEW DISABLING
+
+**CENTCOM'S REBUTTAL.** On X (28 November; CNBC, Arab News, Gulf News): “CLAIM: The U.S. military stole two Iranian oil tankers and the IRGC's navy retook the vessels … FACT: Iran no longer has a navy. The entire situation … is another fabricated lie.” The Lincoln strike group “was well defended and never struck by Iran … and safely returned to the United States last month.” “While U.S. forces and regional partners do control the Strait of Hormuz, there is no toll for passing ships.” No new disabling (6 since July; 158 redirected). GlobalSecurity Day 274: no US or Israeli strike on Iranian territory acknowledged; US deaths 23.
+
+**TEHRAN ON NAVY DAY.** IRGC Navy (late 27 November, Tasnim): tankers mined near the Khasab port entrance and east of the strait, both with positioning systems off. Army Navy (~23:00, 28 November): one of three AIS-dark tankers mined, caught fire and stopped; two turned back. Army air defence: a reconnaissance drone downed over Hormuz (no operator or time named). IRGC Aerospace (27 November): warning shots turned a US F-16 away near Hengam. Rear Adm. Irani: “naval escorts are being provided”; the Fifth Fleet base “razed.” No vessel named, no UKMTO notice, no US comment. Hatami: Hormuz “will remain closed until Iran's conditions are fulfilled”; Akraminia: Iranian control “from the east of the Strait of Hormuz to the north of the Indian Ocean”; Heidari: any launch point “will be a legitimate target.” Ambassador Amiri Moghadam (CNN): exchanges via Pakistan and Qatar “continuing” but slower.
+
+**CARRIERS — RECORD RESOLVED.** CENTCOM announced on 16 November that Theodore Roosevelt was the third carrier in the region (Military.com; Washington Post); George Washington left on 18 November. The President's “extra aircraft carrier” (26 November) therefore refers to Roosevelt; Lincoln is home. Bush (5th Fleet, DVIDS 26 November) and Roosevelt remain.
+
+**STARLINK.** The Washington Post reported a classified assessment that Iran used Starlink to command attack drones in early March, linking it to the 1 March Port Shuaiba strike without confirming use there; a Pentagon spokesperson: “not aware of the existence” of such a report. FT: drones repelled at RAF Lakenheath on 13 November, Iranian link unconfirmed.
+
+**IRAQ / ISRAEL.** NSA Qasim al-Aboudi in Tehran; Rezaei: foreigners must not harm Iran–Iraq economic cooperation; Mokhber: Baghdad must not become a “tool” of “the criminal Trump.” Netanyahu agreed Eisenkot would serve first as prime minister; they meet 29 November; the mandate runs to 6 December with one 14-day extension.
+
+**DOMESTIC.** Rial ~2.99 million/USD; a Sunni cleric shot dead in Sarbaz; Rezaei named eight Raisi-era figures to the SNSC secretariat; Pezeshkian ordered gas conservation amid power cuts.
+
+**NUMBERS.** US deaths 23 (DCAS) / 18 (administration); wounded 865; cost $48.3 billion through 13 November. Brent $95.44 (Friday settle carried); February $90.84.
+
+**Record notes (November 28).** The 'extra carrier' is Roosevelt, not Lincoln; Boxer's latest fix is 25 November in the 5th Fleet; the Riyadh cruise missile belongs to 28 November; GlobalSecurity's 'no CENTCOM release on Pacific Archer' is superseded by CENTCOM's quoted 27 November statement; Pezeshkian's 'we have no money' predates 28 November; Haider al-Aboudi (spokesman) and Qasim al-Aboudi (NSA) are different people.
+
+**What this section does not establish (November 28, 2026).** It does not establish whether any Iranian mine claim involved a real hull, what Iran's seven conditions are, whether the Starlink assessment exists, or whether any Houthi strike damaged Saudi energy assets.
+
+**Sources (November 28):** GlobalSecurity.org Day 274, 28 November 2026; CNBC, 28 November 2026; Arab News, 28 November 2026; Gulf News, 28 November 2026; CBS News live, 28 November 2026; Roya News, 28 November 2026; Tasnim, 28 November 2026; Press TV, 28 November 2026; Mehr, 28 November 2026; Military.com; Washington Post, 16 November 2026; PiQ (Washington Post), 28 November 2026; Iran International, 28 November 2026; Rudaw, 28 November 2026; Anadolu, 28 November 2026; Ynet, 28 November 2026; DVIDS, 25–27 November 2026.
+
+## 1-PRIOR. US-Iran Military Actions — NOVEMBER 27 (DAY 275; GLOBALSECURITY DAY 273; CLOSURE DAY 272): A BLOCKADE-RUNNER DISABLED IN THE GULF OF OMAN; TEHRAN VOWS TO BREAK THE BLOCKADE AND CLAIMS A TANKER 'RECAPTURE'; KUWAIT SUMMONS IRAN'S ENVOY
 
 **AT SEA.** CENTCOM (27 November): “A U.S. military aircraft launched precision munitions that struck the stern of Palau-flagged M/V Pacific Archer” in the Gulf of Oman on 26 November after the Chinese-owned 52,400 dwt bulker left Bandar Abbas and ignored warnings; “propulsion was ultimately disabled, and the civilian crew was unharmed.” Sixth ship disabled since July (previous: Huda, 7 November); 158 redirected. Iran International found no link to the proposed Kharg convoy. Windward (single source, via Maritime Executive): the sanctioned products tanker Voyager Haven exited the Gulf of Oman toward Djibouti. GlobalSecurity Day 273: “No US or Israeli strike on Iranian territory was acknowledged.”
 
@@ -11020,6 +11046,14 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 2. Israel-Iran Conflict
 
+### November 28 Update — A Rotation Offer
+
+- **Netanyahu** (Likud statement) agreed 'that Gadi Eisenkot will serve first as prime minister' given 'the magnitude of the existential threat'; meeting set for 29 November in Herzliya; Eisenkot will test Likud's seriousness 'over the next 24 hours.'
+- **Mandate:** expires 6 December with one 14-day extension (to ~20 December) — reconciling the two dates carried.
+- **No Israel–Iran kinetic event.** Ynet (via aggregators) reports a plan to strike Iran's water, power and oil infrastructure under internal debate; no cabinet decision.
+
+**Sources (November 28):** Anadolu; Ynet; Al Jazeera, 28 November 2026.
+
 ### November 27 Update — Cabinet Silence
 
 - **No readout** of the 26 November security cabinet for a second day; a Sky-attributed 'cancelled' report predates the meeting and does not settle it.
@@ -11271,6 +11305,15 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 3. Trump Administration Iran Policy
 
+### November 28 Update — CENTCOM Speaks for the Administration
+
+- **CENTCOM (X):** 'Iran no longer has a navy'; tanker recapture 'another fabricated lie'; Lincoln home; 'U.S. forces and regional partners do control the Strait of Hormuz,' no toll.
+- **'Extra carrier'** = Roosevelt (CENTCOM, 16 November).
+- **No White House or State statement** on the Kuwait deaths (day 3). Al Jazeera: renewed military action not under consideration until early 2027.
+- **Congress:** Jeffries — end the war 'right out of the gate'; funding expires 11 December.
+
+**Sources (November 28):** CNBC; Arab News; Military.com; GlobalSecurity Day 274; Al Jazeera, 27–28 November 2026.
+
 ### November 27 Update — 'Whenever I Want It'
 
 - **The President (26 November):** 'We have victory at hand. It will happen whenever I want it to happen … giving them every chance to make a deal'; 'We sent an extra aircraft carrier there' (no Navy confirmation); 'we would absolutely hit Pickaxe Mountain, but we haven't seen any real activity there.'
@@ -11502,6 +11545,13 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 4. Iran Nuclear Program Status
 
+### November 28 Update — No New Data
+
+- **No IAEA statement** located; Pickaxe Mountain remains the President's named target if strikes resume.
+- **Behjatabad** complex imagery (ISIS) carried; purpose not established.
+
+**Sources (November 28):** GlobalSecurity Day 274, 28 November 2026.
+
 ### November 27 Update — Pickaxe Named; Behjatabad Imaged
 
 - **Pickaxe Mountain** named by the President as a target if strikes resume; 'we haven't seen any real activity there.'
@@ -11709,6 +11759,16 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 ---
 
 ## 5. Iran Internal Politics
+
+### November 28 Update — Navy Day; a Record Rial
+
+- **Hatami:** Hormuz closed 'until Iran's conditions are fulfilled'; **Mohseni-Eje'i:** Americans 'will no longer even dream' of a Gulf presence; **Vahidi:** joint IRGC–Navy readiness.
+- **Rial** ~2.99 million/USD; **Hemmati:** reserves cover essential imports 'for several months'; October CPI +88.7 percent y/y.
+- **Sarbaz:** Sunni cleric Mawlawi Bashir Salahzehi shot dead — the third in the province this year.
+- **SNSC:** Rezaei appoints eight Raisi-era conservatives; **Reuters:** Parastoo Ahmadi's flogging meant to deter dissent before the January anniversary.
+- **Pezeshkian:** no gas 'without being put to purposeful use'; two-hour power cuts.
+
+**Sources (November 28):** Mehr; Press TV; Tasnim; Roya; Iran International; Gulf News, 28 November 2026.
 
 ### November 27 Update — Blockade Vows; Strike Spreads
 
@@ -11938,6 +11998,12 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 6. Russia as Nuclear Guarantor / Russia-Iran Relations
 
+### November 28 Update — Qatar Calls Lavrov
+
+- **Qatar's PM** told Lavrov Doha supports efforts toward 'a solution that guarantees freedom of navigation and paves the way for a comprehensive agreement' (QNA). No Russia–Iran statement located.
+
+**Sources (November 28):** Qatar Tribune (QNA), 29 November 2026.
+
 ### November 27 Update — 'They Don't Give Very Much'
 
 - **The President:** of Russia's help to Iran, 'I don't think they give very much'; China 'very little involved.' No Russia–Iran statement located for 27 November.
@@ -12058,6 +12124,18 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 ---
 
 ## 7. Russia-Ukraine War Status (April 2026)
+
+### November 28 Update — Drones on Kyiv; Pipelines in Russia; a Reporting Ban
+
+- **AIR:** 162 drones (74 jet), 141 downed, no missiles; daytime jet-drone waves hit a Kyiv critical-infrastructure facility — 1 killed, 5 injured; missiles on Kharkiv and Hatne; Kremenchuk 1 killed. The warned massive strike had not come by 01:00 Kyiv on 29 November.
+- **CASUALTIES:** 27 November revised to at least 15 killed (Nizhyn 7); Sloviansk 22 November final 10.
+- **FRONT:** General Staff 146 clashes (27 November final), 115 (28 November, 22:00) with none on Huliaipole/Orikhiv; DeepState — advance near Mala Tokmachka; ISW — Russian gains west of Huliaipole.
+- **DEEP STRIKES:** Samara (Prosvet) and Nurlino pumping stations, Novoshakhtinsk again; 462 drones toward Moscow (Sobyanin); Ukraine claims >30 killed at the Rubicon base in Berdiansk.
+- **MEDIA BAN:** decree 1151/2026 orders a ban on reporting infrastructure damage and repair timelines.
+- **LIBYA:** Tajani — 'Zelensky's apology'; eastern Libya seeks compensation.
+- **DIPLOMACY:** Witkoff briefs the SFRC 1 December; Biletsky — Donbas withdrawal 'absolute collapse'.
+
+**Sources (November 28):** Interfax-Ukraine; Ukrinform; Kyiv Independent; Kyiv Post (ISW); Air Force, General Staff and DeepState Telegram; TASS; The National, 28 November 2026.
 
 ### November 27 Update — Rail and Power; Rocket Fuel; Libya Conceded
 
@@ -12873,6 +12951,13 @@ The July 1 war report card found **peace talks remain on hold** but the **US, Uk
 
 ## 8. US Military Industrial Capacity
 
+### November 28 Update — Cloud One Corroborated
+
+- **Cloud One:** NBC and Federal News Network corroborate the USAF breach; FNN dates discovery 'earlier in the year' (Reuters: 'within the past month'); Pentagon: systems 'safe, secure.'
+- **Sustainment (carried, TWZ):** ration shortfalls on some blockade ships; 17 destroyers support the blockade.
+
+**Sources (November 28):** Taipei Times (AFP); TWZ, 21–29 November 2026.
+
 ### November 27 Update — Missiles for Shipping; a Cloud Breach
 
 - **The President:** US forces 'launched 150 missiles' to protect commercial shipping; a Patriot unit credited with 560 intercepts since March (his figures).
@@ -13050,6 +13135,15 @@ The July 1 war report card found **peace talks remain on hold** but the **US, Uk
 ---
 
 ## 9. Saudi Arabia-Iran Relations
+
+### November 28 Update — Five Claimed Operations
+
+- **Houthis (Saree):** five operations in 48 hours — King Khalid airport, Abha and Khamis Mushait radars, the Jazan refinery, the Hawiyah gas plant, Shuqaiq and Jazan power stations (unverified).
+- **Coalition:** cruise missile toward Riyadh and ballistic missiles toward the south destroyed; debris at al-Shuqayq; evening 'retaliatory operation.'
+- **Mecca pact:** Sharif receives the Saudi defence and foreign ministers; Turkey confirms air-defence and EW support, no Yemen troops.
+- **No Aramco statement** on Ras Tanura, Jazan or Hawiyah.
+
+**Sources (November 28):** Roya; Anadolu; CBS; Gulf News; The National; House of Saud, 27–28 November 2026.
 
 ### November 27 Update — The Mecca Pact Meets; Ras Tanura Silent
 
@@ -13487,6 +13581,14 @@ NO IRANIAN FIRE at a GCC host state for a fourth consecutive day; the IRGC's Sep
 ---
 
 ## 10. Houthi/Red Sea Situation
+
+### November 28 Update — A Hijack off Balhaf
+
+- **UKMTO 225-26:** armed persons boarded and took command of a cargo ship 64 nm SW of Balhaf; they later left; crew safe; EUNAVFOR — six armed pirates. Not attributed to the Houthis.
+- **Sanaa:** Houthi media — 13 to 15 wounded in Bir Abu Shamlah; a Mokha power-plant fire.
+- **Humanitarian:** NRC — 'well over 20 million' in the north lack aid; FAO/WFP — 1.8 million in government areas in emergency hunger.
+
+**Sources (November 28):** Roya; Gulf News; CBS; AFP via Free Malaysia Today, 28 November 2026.
 
 ### November 27 Update — Al-Turbah Disputed
 
@@ -14022,6 +14124,15 @@ The Houthis claimed responsibility for the missile attack on the **NCC Ghazal**,
 
 ## 11. NATO Developments
 
+### November 28 Update — Baltic Restraint; Ministers 2 December
+
+- **Latvia:** a drone briefly violated airspace near Ludza on 27 November (NATO jets responded).
+- **Der Spiegel:** Berlin urged Kyiv to show restraint in the Baltic; **Romania** seeks joint NATO threat assessments.
+- **Cologne Bonn** airport halted after a drone sighting; **Lakenheath** drone swarm (13 November) reported by the FT.
+- NATO foreign ministers meet 2 December.
+
+**Sources (November 28):** US News (Reuters); TASS (Spiegel); Kyiv Post; Ukrinform, 27–28 November 2026.
+
 ### November 27 Update — Whose Escalation; NATO Ministers 2 December
 
 - **Trump–Rutte text:** the President's posted version adds Ukraine to the 'expand the War' warning; a NATO official says the agreed text named only Russia.
@@ -14244,6 +14355,15 @@ The incident is the most physically consequential of the growing series of NATO 
 ---
 
 ## 12. US-China Relations
+
+### November 28 Update — Taiwan Votes; Beijing Silent
+
+- **Results:** KMT 11 chiefs, DPP 10, independent 1; municipalities 3–3; Taipei — Chiang Wan-an 53.72 percent vs Puma Shen 45.69 percent (turnout 72.14 percent); DPP flips Taichung, Hsinchu County, Changhua, Yunlin, Chiayi City, Yilan; TPP councillors 34; pro-nuclear referendum passes.
+- **Beijing:** no TAO or MFA reaction; Weibo hashtag blocked. **Washington:** no comment.
+- **PLA:** election-eve 33 sorties, 27 across the median line; Reuters — floating-bridge drill in Dacheng Bay, Fujian.
+- **Trade:** no MOFCOM measure; mineral waivers to 10 January 2027; Huawei convicted in Brooklyn.
+
+**Sources (November 28):** CNA; Focus Taiwan; Taiwan MND; Taipei Times (Reuters, AFP); Xinhua, 26–29 November 2026.
 
 ### November 27 Update — Election-Eve Surge; 20 → 40 Percent
 
@@ -14935,6 +15055,14 @@ The **~30% effective China tariff holds,** but the **Section 122 10% global tari
 
 ## 13. Germany-Russia Relations
 
+### November 28 Update — Bars Drones; Baltic Caution
+
+- **Welt am Sonntag:** defence ministry plans €330m for more than 2,000 Ukrainian Bars missile-drones and Bundeswehr adoption of Delta.
+- **Der Spiegel:** Berlin fears spread to the Baltic; Pistorius cautioned his Ukrainian counterpart.
+- **Rheinmetall** drops its planned 155 mm plant in Ukraine.
+
+**Sources (November 28):** TASS (Welt am Sonntag; Der Spiegel); Kyiv Independent, 27–28 November 2026.
+
 ### November 27 Update — €12 Billion for 2027
 
 - **Bundestag** passed the 2027 budget with €12bn for Ukraine and ~€140bn for defence; **Merz** opposes new EU debt, warns interest costs would exceed €150bn over the next MFF.
@@ -15044,6 +15172,15 @@ The **~30% effective China tariff holds,** but the **Section 122 10% global tari
 ---
 
 ## 14. North Korea
+
+### November 28 Update — A China Trip Watched
+
+- **NIS:** 'monitoring various developments' on reports Kim may soon visit China — early December, before Trump–Xi in Miami (single source).
+- **Pukchang** air base back in use with MiG-23s (NK News imagery).
+- **MDL:** ~30 crossings in October, ~10 in November.
+- **Plenum** late December, undated; no launch since 4 November.
+
+**Sources (November 28):** Yonhap, 27–28 November 2026.
 
 ### November 27 Update — A Year-End Plenum; 'Alliance Relations'
 
@@ -15678,6 +15815,12 @@ No confirmed new missile launch was reported over **July 1-4,** but Pyongyang's 
 
 ## 15. Trump Third Term
 
+### November 28 Update — No New Statement
+
+- No new presidential statement on Iran located for 28 November; CENTCOM's X post carried the US line. The new Congress is seated 3 January; Jeffries signals an early push to end the war.
+
+**Sources (November 28):** GlobalSecurity Day 274; Al Jazeera, 27–28 November 2026.
+
 ### November 27 Update — 'Whenever I Want It'
 
 - **The President** framed the Iran war's end as his timing alone ('whenever I want it'), praised 'the greatest naval blockade,' defended calling Putin a 'friend' and said Putin may attend the Miami G20; 17 lawmakers urge rescinding the invitation. Congress in recess; funding expires 11 December.
@@ -15796,6 +15939,16 @@ No confirmed new missile launch was reported over **July 1-4,** but Pyongyang's 
 ---
 
 ## 16. Venezuela — Operation Absolute Resolve and Aftermath
+
+### November 28 Update — A Drone Command; TIAR Convened
+
+- **Rodríguez** created a FANB Unmanned Systems Command ('nunca para agredir a otro país') under MG Peñaloza, tied to resumed US military cooperation; SOFA question open.
+- **OAS:** TIAR organ of consultation convened on narco-terror (14–2–1; no armed force; ministers within 75 days) — single source.
+- **Arrears:** ~$2.74bn IDB, ~$1.42bn CAF; Transparencia disputes the debt figures and filed a Maduro–Flores network report with SDNY.
+- **Maduro:** government brief 30 November; oral argument 17 December; trial 14 June 2027.
+- No report on Ramo Verde (day 19); Ley Bolívar 1 December; González 5 December.
+
+**Sources (November 28):** Infobae; TalCual; El Tiempo; The Arab Weekly (Reuters); USA Herald, 27–28 November 2026.
 
 ### November 27 Update — A Treasury Bridge
 
@@ -16374,6 +16527,16 @@ Venezuela's constitutional crisis deepened: experts and the NGO Acceso a la Just
 
 ## 17. Cuba — Cascading Crisis
 
+### November 28 Update — VAT, Levies and a Narrower Libreta
+
+- **Draft tax law:** gradual VAT and dollar import levies from 1 January; deficit authorisation +85 percent.
+- **Ration book** limited to 883,000 people.
+- **Halima:** Egyptian owner lists a 'possible drone attack' among hypotheses; winds were light (14ymedio).
+- **Havana water:** Cuenca Sur main ruptured; **27N:** journalists besieged; US Embassy urges prisoner releases.
+- No UNE note for 28 November; no tanker arrival.
+
+**Sources (November 28):** 14ymedio; Cubadebate; Infobae; Periódico Cubano, 27–28 November 2026.
+
 ### November 27 Update — 1,689 MW; a Shipwreck off Mariel
 
 - **UNE:** 26 November outage all day, peak 1,689 MW; 27 November forecast 1,630 MW; Mariel 6 no longer listed out for fuel.
@@ -16832,6 +16995,15 @@ Cuba has now suffered its **fourth island-wide blackout of 2026**, leaving about
 
 ## 18. Colombia — Economic Emergency and US Pressure
 
+### November 28 Update — Drone Cell Held; Tumaco on File
+
+- **Captures:** five Urías Rondón members including alias 'Gafitas,' with 3D printers and drone munitions.
+- **Expediente 7686:** the House Accusations Commission opens a file on De la Espriella over the Escudo de las Américas and US troops in Tumaco.
+- **Energy:** lowest November reservoir inflows since 1982 (storage 75.98 percent).
+- **Petro:** Supreme Court preliminary inquiry ('sexocontratos').
+
+**Sources (November 28):** Infobae; El Tiempo, 28 November 2026.
+
 ### November 27 Update — Drones in Bolívar; a December Trade Deal
 
 - **El Arenal (sur de Bolívar):** a drone attack killed Subintendente Óscar Mauricio Díaz; explosives intercepted near Puerto Gaitán (Meta).
@@ -17157,6 +17329,16 @@ Colombia's president-elect **Abelardo de la Espriella** takes office on **August
 ---
 
 ## 19. Hormuz-Dependent Economies and the Widening Energy-Infrastructure War
+
+### November 28 Update — Markets Shut; OPEC+ Sunday
+
+- **Brent** (January) $95.44 carried; February $90.84 — expect a ~$4.60 roll artefact after 30 November; WTI $83.08; Brent ~−16 percent in November.
+- **OPEC+** (29 November): 'agreement in principle' to hold Q1-2027; Iraq to seek a higher ceiling.
+- **Hormuz:** hormuz.now 5 crossings, 7-day average 5.0 (~6 percent); 608 stationary; Kpler oil flow ~54 percent of pre-war.
+- **Gas:** TTF ~€86; EU storage 65.34 percent; Qatar exports up ~a quarter on October.
+- **Countries:** Bangladesh — 55 LNG cargoes cancelled; India — Iraq the #2 supplier; Japan JEPX highest since August 2022; AAA $3.5305.
+
+**Sources (November 28):** FinanceFeeds (CNBC); The National; Iran International; hormuz.now; straits.live; GIE AGSI; Bloomberg; Dhaka Tribune; Sangri Today; AAA, 26–28 November 2026.
 
 ### November 27 Update — Brent $95.44; Seoul Hikes
 
