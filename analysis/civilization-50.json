@@ -12,7 +12,7 @@
     "schema_version": "1.0",
     "view_count": 107639,
     "view_count_updated": "2026-04-03",
-    "last_scoring_date": "2026-09-01"
+    "last_scoring_date": "2026-12-01"
   },
   "synopsis": "This lecture surveys the history of the British Isles from prehistory to the 19th century, arguing that Britain's geography, lack of major rivers, and mountainous terrain forced continuous innovation through a process of 'open cooperative competition' and 'creative destruction' via successive invasions. The speaker traces British history through the Yamnaya conquest, Roman settlement, Anglo-Saxon migration, Viking incursions, the Norman Conquest, the Magna Carta, the Hundred Years War, the Wars of the Roses, the Tudor dynasty, the English Civil War, the Glorious Revolution, and the establishment of the Bank of England. The lecture concludes by identifying three pillars of British imperial dominance — the Royal Navy, the Bank of England, and the English language — and contrasting British political philosophy (Hobbes, Locke, Bentham, Mill) with Continental European thought (Rousseau, Kant), arguing the former produced pragmatic liberalism while the latter led to communism and Nazism.",
   "thesis": {
@@ -33,7 +33,7 @@
         "timestamp": "01:08:17",
         "falsifiable": true,
         "status": "untested",
-        "status_note": "No American civil war has occurred as of April 2026. Political polarization remains high but no armed conflict between organized factions has materialized. SCOTUS struck down IEEPA tariffs (March 2026), showing institutional checks still functioning, which cuts against the civil war thesis.",
+        "status_note": "No American civil war has occurred as of April 2026. Political polarization remains high but no armed conflict between organized factions has materialized. SCOTUS struck down IEEPA tariffs (March 2026), showing institutional checks still functioning, which cuts against the civil war thesis. [December 1, 2026 monthly update — Day 279] **Untested; no movement toward civil war in Sep–Nov 2026.** The project record logs no organised armed conflict between American factions. The period's central national dispute — the Iran war — was settled at the ballot box: on 3 November **Democrats won both chambers of Congress**, the Vice President conceded the war was 'the reason we lost', and the new Congress is seated 3 January 2027. The religious-versus-Enlightenment cleavage the lecture posits did not surface as a distinct axis of conflict in the record. The prediction is long-horizon ('probably headed') and stays open.",
         "type": "prediction"
       }
     ]

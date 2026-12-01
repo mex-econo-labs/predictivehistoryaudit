@@ -12,7 +12,7 @@
     "upload_date": "2024-06-05",
     "view_count": 473578,
     "view_count_updated": "2026-04-03",
-    "last_scoring_date": "2026-09-01"
+    "last_scoring_date": "2026-12-01"
   },
   "synopsis": "This lecture argues that Putin has a deliberate strategic plan to destroy the American Empire by exploiting three structural weaknesses: imperial overextension, unsustainable debt, and internal civil discord. The speaker outlines Putin's multi-front strategy — dragging out the Ukraine war as a resource drain, encouraging Iran to provoke the US into another war, leveraging North Korea as a distraction, expanding BRICS to undermine the dollar, and maintaining the Russia-China relationship. The second half presents an extended revisionist analysis of Stalin's WWII strategy, arguing that Stalin deliberately allowed Hitler to invade the Soviet Union because game theory shows this was the optimal scenario for Soviet survival and superpower emergence. The lecture concludes with a philosophical comparison between British (narrow, empiricist, logical) and Russian (broad, mystical, intuitive) thinking traditions, arguing that the Russian 'strategic imagination' enables leaders like Stalin and Putin to outmaneuver the West.",
   "thesis": {
@@ -35,7 +35,7 @@
         "timestamp": "00:15:35",
         "falsifiable": true,
         "status": "partially_confirmed",
-        "status_note": "The war has indeed continued without direct expansion to NATO countries. However, Russia has been actively advancing rather than maintaining status quo, and there have been periods of negotiation talk (Trump-brokered ceasefire discussions). The war continues as of March 2026 with 128 combat engagements on a single day (March 12, 2026).",
+        "status_note": "The war has indeed continued without direct expansion to NATO countries. However, Russia has been actively advancing rather than maintaining status quo, and there have been periods of negotiation talk (Trump-brokered ceasefire discussions). The war continues as of March 2026 with 128 combat engagements on a single day (March 12, 2026). [December 1, 2026 monthly update — Day 279] **Partially_confirmed stands, and the status-quo leg fits better than in March.** The line is roughly static (DeepState: Russian net −45 km² over 30 days; Russia holds ~19%). Russia negotiated without settling: Witkoff met Putin in St Petersburg (October), the first Russia–Ukraine–US trilateral since February produced a prisoner exchange and no ceasefire, a 12 October 'energy ceasefire' held one night, and after the Kerch bridge strikes Putin said \"there will be no agreements.\" Kh-101s landing in Poland (November) and Baltic incidents brought no Russia–NATO war. The 'will not negotiate' leg remains wrong: Moscow talks, it just does not settle.",
         "screencap": "B_al2wgk49Y_001535_20.jpg",
         "type": "prediction"
       },
@@ -53,7 +53,7 @@
         "timestamp": "00:18:48",
         "falsifiable": true,
         "status": "partially_confirmed",
-        "status_note": "North Korea deployed 12,000 troops to Russia, profited from arms sales ($20B+), and Kim invoked the Iran war to justify nuclear weapons. Solid-fuel engine test (2,500 kN, 26% increase over previous); Kim demands nuclear recognition from US. Russia-DPRK mutual defense treaty strengthened. However, North Korea has not significantly threatened South Korea or Japan in ways that forced major US resource diversion to East Asia.",
+        "status_note": "North Korea deployed 12,000 troops to Russia, profited from arms sales ($20B+), and Kim invoked the Iran war to justify nuclear weapons. Solid-fuel engine test (2,500 kN, 26% increase over previous); Kim demands nuclear recognition from US. Russia-DPRK mutual defense treaty strengthened. However, North Korea has not significantly threatened South Korea or Japan in ways that forced major US resource diversion to East Asia. [December 1, 2026 monthly update — Day 279] **Partially_confirmed stands; belligerence grew in rhetoric and capability, not in force.** North Korea tested a submarine-launched cruise missile (14 October, first underwater launch in ~3 years), declared its nuclear status \"irreversible\" at the UN, ordered missile production up 2.5× over five years, pledged to expand tactical nukes (Seoul \"takes it seriously\") and said any challenge to its nuclear status is a declaration of war; Russia–DPRK \"alliance relations\" deepened and Kim left for a state visit to China on 30 November. But there was no nuclear test, no ICBM launch and no armed clash with South Korea or Japan, and US attention stayed on Iran.",
         "screencap": "B_al2wgk49Y_001848_22.jpg",
         "type": "prediction"
       },
@@ -62,7 +62,7 @@
         "timestamp": "00:19:43",
         "falsifiable": true,
         "status": "partially_confirmed",
-        "status_note": "BRICS has continued to expand with new members. However, no formal new currency has been announced. De-dollarization efforts remain incremental rather than systemic.",
+        "status_note": "BRICS has continued to expand with new members. However, no formal new currency has been announced. De-dollarization efforts remain incremental rather than systemic. [December 1, 2026 monthly update — Day 279] **Partially_confirmed stands.** The New Delhi BRICS summit (12–13 September), attended by Xi, Putin and Pezeshkian, adopted a declaration calling for \"maximum restraint\" in West Asia that named no party, and named China 2027 chair. **No BRICS currency or new trading system was announced**, and the dollar system's strain this quarter showed up in US yields (10-year briefly >5%, 14 September), not in a BRICS alternative. Expansion continues as membership rather than as a financial architecture.",
         "screencap": "B_al2wgk49Y_001943_23.jpg",
         "type": "prediction"
       },
@@ -107,7 +107,7 @@
         "timestamp": "00:26:20",
         "falsifiable": true,
         "status": "partially_confirmed",
-        "status_note": "US-China trade war escalated; SCOTUS ruled IEEPA tariff authority unconstitutional (Mar 2026), forcing shift to Section 122 (150-day cap, 15% ceiling). China tariffs now at 47% via Section 301. China has deepened ties with Russia but maintains extensive global trade relationships and is not as isolated as described.",
+        "status_note": "US-China trade war escalated; SCOTUS ruled IEEPA tariff authority unconstitutional (Mar 2026), forcing shift to Section 122 (150-day cap, 15% ceiling). China tariffs now at 47% via Section 301. China has deepened ties with Russia but maintains extensive global trade relationships and is not as isolated as described. [December 1, 2026 monthly update — Day 279] **Partially_confirmed stands; the antecedent receded.** Washington moved toward accommodation with Beijing: Xi made a state visit to the US (23–25 September), the trade truce was extended to 10 January 2027, and the Shenzhen Trump–Xi bilateral and Trump–Xi–Putin trilateral (19 November) followed. China is far from isolated — September exports +36.3% y/y. Xi still coordinates closely with Putin (two hours on Ukraine before Shenzhen), and US pressure continues at the margin (Section 301 tariffs on 14 economies, a chip rule).",
         "screencap": "B_al2wgk49Y_002620_28.jpg",
         "type": "prediction"
       },
