@@ -1,6 +1,8 @@
-# Geopolitical Briefing: State of the World as of December 23, 2026
+# Geopolitical Briefing: State of the World as of December 24, 2026
 
 **Monthly scoring pass: December 1, 2026** — 983 predictions across 170 analysis files re-scored against the record through 30 November; 15 status changes, zero US ground troops in Iran on Day 278 (see §0).
+
+Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through December 23, 2026. **Last updated: December 24, 2026** (**Day 302**, incorporating the **December 23** data cycle — project **Day 301**; GlobalSecurity's **Day 299**; **closure Day 298**; **ceasefire Day 260**, breached-not-cancelled — TRUMP SAYS THERE IS 'NO IMMEDIATE PLAN AT ALL' FOR IRAN AND TIES A DECISION TO IRANIAN 'SURRENDER'; HE AND EISENKOT ADD CHEMICAL WEAPONS TO THEIR SHARED RED LINES AND FORM A WORKING GROUP; HEGSETH DENIES A CLAIM THAT HE PUSHED ENERGY STRIKES BEFORE 3 JANUARY; THREE TANKERS ARE HIT OFF BASRA AND QATAR NAMES IRAN OVER ITS LNG CARRIER; BRENT FALLS 3.5%; RUSSIA HITS KYIV WITH ONE OF THE YEAR'S LARGEST STRIKES BEFORE THE FIRST HOLIDAY-TRUCE WINDOW OPENS; FINLAND SHOOTS DOWN AN OBJECT FROM THE EAST; MARINE TRAINING BEGINS AT GUANTÁNAMO. Zero US ground troops in Iran, Day 301.)
 
 Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through December 22, 2026. **Last updated: December 23, 2026** (**Day 301**, incorporating the **December 22** data cycle — project **Day 300**; GlobalSecurity's **Day 298**; **closure Day 297**; **ceasefire Day 259**, breached-not-cancelled — THE IRGC CLAIMS A MISSILE STRIKE ON A US PATRIOT SITE IN KUWAIT, CITING AN UNVERIFIED US ATTACK NEAR JASK, AND KUWAIT BLAMES IRAN; CENTCOM DISABLES AN EIGHTH BLOCKADE RUNNER; THE SHIPPING WAR REACHES KHOR FAKKAN, BASRA AND A QATARI LNG CARRIER; BRENT GAINS 3.6%; THE US SPR FALLS TO ITS LOWEST SINCE 1982; EISENKOT MEETS TRUMP WITH NO READOUT AT COMPILE; RUSSIA STRIKES KYIV ON THE EVE OF THE HOLIDAY TRUCE WHILE UKRAINE HITS CRIMEA'S RAIL LINKS; THE NYT REPORTS STEPPED-UP US PLANNING AGAINST CUBA; PYONGYANG THREATENS 'PREEMPTIVE' LOGIC AGAINST JAPAN. Zero US ground troops in Iran, Day 300.)
 
@@ -87,6 +89,8 @@ Compiled for evaluation of mid-2024 predictions. All information sourced from pu
 Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through October 20, 2026. **Last updated: October 21, 2026** (**Day 237**, incorporating the **October 20** data cycle — GlobalSecurity’s **Day 235**. **THE FIRST REPORTED TEXT OF THIS WAR SAID TO CARRY PRELIMINARY ASSENT FROM BOTH CAPITALS ARRIVED ON THE SAME DAY TEHRAN DENIED ANY NUCLEAR NEGOTIATION EXISTS.** **QATAR AND PAKISTAN** tabled a **compromise proposal** — a **confidential, unannounced IAEA visit** to Iranian nuclear sites against **Tehran receiving the interest on its $6 billion of frozen assets held in Qatar** — delivered in Tehran by **FIELD MARSHAL ASIM MUNIR** on his **fifth visit since the April ceasefire**, reported to carry **American approval and prior Iranian approval**, **unsigned and unconfirmed by either government**; hours earlier **ESMAIL BAGHAEI** said **“WE HAVE NOT ENTERED NUCLEAR NEGOTIATIONS WITH THE AMERICAN SIDE,”** called the idea the US could strike without retaliation an **“illusion,”** and promised a response **“equal in force”** at minimum. **REUTERS**, on **three senior Iranian officials**, reported that Tehran has **deliberately prolonged the talks to weaken the President before 3 November** and is **“preparing for renewed Israeli and US attacks, not for a deal.”** **TRUMP**, in the Oval Office: **“which way do we want to win? Do we want to win the nice way or the not nice way?”** — and he **asked European governments for help and was refused**. **HEGSETH** flew **unannounced to OVDA AIR BASE** for **about thirty minutes with NETANYAHU**, **Emirati representatives present**, on the **“potential resumption of major military operations”**; **NETANYAHU** named **“the elimination of the Iranian regime”** as the **primary objective** and named no force; **VANCE declined to endorse him**. On the water the **IRGC mine claim grew from two hulls to three within one day with no ship’s name**, against **UKMTO’s single undamaged-tanker incident 121 nautical miles east of Duqm — outside the Strait**; an **MQ-9 claim** was called **false** by a US official; **IRGC spokesman HOSSEIN MOJABI** threatened the **Gulf’s undersea internet cables** and said **“new weapons will be unveiled.”** The measurement moved in one place and it undermines the rest: **61 of 174 screened tankers running AIS-dark, about 35 percent, up from 38 hulls**, which makes the same feed’s **4-transit print a floor**. The **IMO** put **6,000 seafarers on about 400 vessels stranded**, a **“double blockade,”** **113 incidents and 24 mariners killed** against **UKMTO’s 135 and 76** — which **partly withdraws this briefing’s demotion of the 400 figure one cycle ago, a scope error**. **BRITAIN** committed **RAF Typhoons to defensive counter-air missions over Saudi cities**, plus an **A400M**, **advisers** and **refuelling**, with the **Ministry of Defence stating British jets will not conduct offensive strikes** — the **second European commitment to the Peninsula after France at Yanbu, in the same cycle the President said Europe refused him against Iran**. **BRENT fractured across $3.69, $109.16 to $112.85**, the feeds split on the sign, and for the first time since 15 October the move was attributed to **Gulf events** rather than to Russia policy. The United States made its **first domestic appropriation caused by the Strait**: an **$8 billion USDA Harvest Fuel Relief Program** announced in a **Kansas campaign speech**, after retail diesel hit a record **$6.50 a gallon in September**. **THE GROUND CORRECTION:** the previous cycle’s claim that **“both American amphibious big decks remain west of the international date line” is WITHDRAWN** — there are **three deployed big decks** and **USS BOXER (LHD-4) with USS COMSTOCK, USS PORTLAND and the 11TH MEU is in the ARABIAN SEA and has been since July**, idle for **237 days**, which **strengthens the ground negative by removing capability as an explanation**. Pentagon toll **unchanged at 21 and 865**. **43rd silent period ashore; Kharg operationally null a 42nd cycle; Closure Day 234; ZERO US GROUND TROOPS IN IRAN, DAY 237.**)
 
 
+> **Daily update — December 24, 2026 (Day 302; December 23 data cycle — project Day 301; GlobalSecurity Day 299; closure Day 298; ceasefire Day 260).** **Trump says 'no immediate plan' on Iran, the Christmas truce takes hold after a barrage on Kyiv, and Qatar names Iran.** **Iran:** the Mar-a-Lago outcome — Trump: 'we have no immediate plan at all', a decision if Iran does not 'virtually surrender', 'locked and loaded, but there is nothing urgent'; Eisenkot: a joint aim to stop Iranian chemical weapons and a US–Israeli working group; Channel 12 alone reports chemical-weapons and 90% enrichment red lines. Carlson says Hegseth pushed energy strikes before 3 January — Hegseth: 'completely false'. Three tankers hit off Basra (UKMTO 266-26), export halt disputed; IRGC claims mine hits under 'US fighter escort' and a 13th MQM-170; no strike on Iran; blockade 175/8. **Gulf:** Qatar calls the Al Shamal attack 'a hostile act'; the GCC condemned Ali Al Salem; Sanaa camp blast disputed. **US forces:** zero ground troops, Day 301; the only Marine/SOF flow is to Guantánamo; Hershel 'Woody' Williams left Mayport. **Russia-Ukraine:** one of the year's largest strikes (36 Kh-101, undisclosed ballistic) before the truce — Kyiv 8 killed, the HPP dam targeted, the ICRC office hit; the first window opened 21:01 UTC with Russia's order silent on the Black Sea and no violations claimed in its first hours; GS 22 December final 105 (streak 14); DeepState +5.38 km²; Finland shoots down an object from the east; Pollard appointed. **Elsewhere:** Trump on Cuba — 'if they have weapons of any kind, we'd probably do something'; UNE 1,626 MW actual; Foro Penal 249; S. 6088 could 'cause a large-scale trade war, and worse'; MOFCOM gallium fines; PLA joint air-sea training two days running; Kursk monument to DPRK dead. **Markets:** Brent $90.65 (−3.5%), WTI $81.29, TTF ~€66.4; EIA crude +0.83m, SPR −3.66m; hormuz.now stationary 497 → 309 as AIS-silent ships jump to 158.
+>
 > **Daily update — December 23, 2026 (Day 301; December 22 data cycle — project Day 300; GlobalSecurity Day 298; closure Day 297; ceasefire Day 259).** **The IRGC claims a strike on a US Patriot site in Kuwait, the blockade disables an eighth ship, and Russia hits Kyiv on the eve of the truce.** **Iran:** the IRGC says it fired missiles at a US Patriot battery at Ali Al Salem in answer to an alleged failed US attack near Jask — Kuwait intercepted, reported no damage and blamed Iran; the US is silent on both. CENTCOM disabled the M/V Ken G out of Bandar Abbas (175 redirected / 8 disabled). An LNG tanker and a cargo ship were hit off Khor Fakkan (UKMTO 261/262-26), tankers off Basra (TRIDENT 9) and Al Faw (259-26), and Nakilat's Al Shamal was damaged. Tehran says the Dhi Qar strike 'will not go unanswered'; KH's list of the four dead omits al-Halfi. Eisenkot met Trump — no readout at compile; Reed summons Hegseth for 12 January; the 1406 budget was submitted. **Gulf:** Kuwait's Foreign Ministry condemns 'repeated, illicit Iranian aggressions'; Houthi claims on Uthmaniyah, Aramco Riyadh and Jizan unconfirmed; coalition strikes Taiz. **US forces:** zero ground troops, Day 300. **Russia-Ukraine:** ballistic missiles on Kyiv ~26 hours before the first truce window (≥14 injured); Peskov — 'the ceasefire has been confirmed'; Ukraine hits the Syvash rail bridge and the Henichesk road bridge; Zelensky–Trump call — '700 Ukrainians'; Havrysh named for Washington; GS 21 December final 226 (streak 13); DeepState unchanged. **Elsewhere:** NYT — US planning for possible strikes on Cuban military targets stepped up; CBS — 'hundreds' of Marines and SOF near Cuba; UNE 1,712 MW actual; Entity List rule published (91 FR 84485); MOFCOM threatens countermeasures; DPRK — 'more offensive and preemptive new logic' against Japan. **Markets:** Brent $93.90 (+3.6%), WTI $84.34, TTF ~€71; SPR 259.4m bbl, lowest since 1982; hormuz.now 21 December confirmed zero outbound.
 >
 > **Daily update — December 22, 2026 (Day 300; December 21 data cycle — project Day 299; GlobalSecurity Day 297; closure Day 296; ceasefire Day 258).** **A US strike in Iraq kills Iranians, Kuwait comes under fire, and Moscow concedes the Crimean Bridge needs rebuilding.** **Iran:** a US stand-off strike on a vehicle in Dhi Qar, Iraq, killed four including three Iranians (Iran's consul) — Kataib Hezbollah names two Iranian advisers and its intelligence commander al-Halfi; US officials confirm anonymously, CENTCOM silent; Baghdad: 'flagrant violation'; not on Iranian territory. Kuwait intercepted missiles and drones ~3 hours later, attacker unnamed. UKMTO 256-26, 257-26 and 258-26 — three ships hit near Hormuz and off Sohar; CENTCOM blockade 174 redirected / 7 disabled / 122 humanitarian; Netanyahu says Eisenkot cancelled a 9 December strike order, Eisenkot's party denies it; Iran shuts offices 22 December for gas. **Gulf:** Saudi Energy Ministry — Jazan pier strike killed a Filipino worker; Houthi missile at the Eastern Province and drones at Riyadh intercepted; Iran's protest note to the UAE over an ex-air chief's podcast. **US forces:** zero ground troops, Day 299; USNI 21 December — two carriers and Makin Island/Murtha in the Arabian Sea, none in the Persian Gulf; the Boxer ARG pulls into Thailand; Trump calls the NDAA failure a 'Hope Certificate' for Iran; DCAS 888 injured; Israel's PMO — regime change not achievable 'with an air campaign alone'. **Russia-Ukraine:** Nikitin — full rail traffic only 'after full restoration of the structures'; ferries for Crimea passengers; DeepState −86.51 km² (19.381%) on a Ukrainian gain; GS streak 12, 21 December interim 209; Zaluzhnyi's resignation received; UNSC Res. 2846 — Pollard caretaker SG. **Elsewhere:** Colombia passes its fiscal-rescue law (wealth tax dropped); UNE 1,495 MW actual; China's MFA — 'all measures necessary' over Cuba; Foro Penal 245; House passes S. 6088 331–0; WPK plenum closes — 'additional decisive measures' for the nuclear posture, no mention of the US or ROK. **Markets:** Brent $90.61, WTI January expires $81.94, TTF ~€68.47 (four-month low); hormuz.now 21 December 5P, zero outbound.
@@ -531,7 +535,19 @@ US troop levels in the Middle East remain **above 50,000**, roughly **10,000 abo
 
 *Monthly-pass sources: Council on Foreign Relations Global Conflict Tracker; CNN; Task & Purpose; National Security Journal; Kyiv Independent; UK Defence Journal; Newsweek; GlobalSecurity.org; ISW; DeepState; Al Jazeera; Manila Times; MercoPress; CP24; Latin America Reports; Washington Examiner; World Politics Review; Times of Israel; Israel National News; Pakistan Today; Middle East Eye; American Enterprise Institute China & Taiwan Update (July 2, 24, 31, 2026); NK News; The Washington Post; Spokesman-Review; RT; Military.com; War Resisters' International; Kurdistan24; CSIS; NPR; PBS NewsHour; CBS News; CNBC; House of Commons Library; Britannica; Bloomberg. Web-verified August 1, 2026.*
 
-## 1. US-Iran Military Actions — DECEMBER 22 (DAY 300; GLOBALSECURITY DAY 298; CLOSURE DAY 297): AN IRGC CLAIM ON A US PATRIOT SITE; AN EIGHTH SHIP DISABLED
+## 1. US-Iran Military Actions — DECEMBER 23 (DAY 301; GLOBALSECURITY DAY 299; CLOSURE DAY 298): 'NO IMMEDIATE PLAN AT ALL'
+
+**MAR-A-LAGO OUTCOME.** Published after the last compile: Trump said 'we have no immediate plan at all' and 'we're going to make a decision if, if they don't, you know, virtually surrender'; on 23 December he told Axios he was 'thinking' about resuming operations — 'We are locked and loaded, but there is nothing urgent.' Eisenkot said they agreed to prevent Iran developing chemical weapons and would form a joint strategic working group (i24: Hegseth and NSC chief Nitzan Alon leading). Channel 12 alone reported agreed red lines — operational chemical weapons, enrichment from 60% to 90%, alternative warhead routes. No written joint statement, White House readout, ground, island, Kharg or Pickaxe Mountain language.
+
+**A DISPUTED PROPOSAL.** Tucker Carlson alleged Hegseth pressed for strikes on Iran's civilian energy infrastructure before the new Congress sits on 3 January; Hegseth: 'completely false & a shameless smear'.
+
+**AT SEA.** Three tankers — FLORIA, MT WILDEBEEST and STELLA — were hit by drones off Basra (UKMTO 266-26); a security source said Iraq could not export oil that day, the oil ministry reportedly denied it. Qatar formally accused Iran of attacking the LNG carrier Al Shamal. The IRGC claimed more tankers struck mines under 'US fighter escort' and a 13th US MQM-170 downed; no ship named, no US comment. UKMTO 263-26 is now identified as the Ken G disabling and 264-26 as TRIDENT 9.
+
+**NO US STRIKE.** No US or Israeli strike on Iranian territory; CENTCOM's blockade count stays 175 redirected / 8 disabled; the IRGC promises a 'decisive and harsh response' over Dhi Qar and calls the dead 'pilgrims'. Zero US ground troops in Iran, Day 301.
+
+**Sources:** ABC News (https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403); Axios (https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons); i24NEWS (https://www.i24news.tv/en/news/israel/diplomacy-defense/artc-us-and-israel-make-thwarting-iranian-chemical-weapons-a-strategic-goal); Times of Israel (https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump); Mediaite (https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/); Al Jazeera (https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports); Middle East Eye (https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker); Mehr (https://en.mehrnews.com/news/250311/Two-oil-tankers-hit-mines-near-Khasab-east-of-Musandam); GlobalSecurity Day 299 (https://www.globalsecurity.org/military/ops/iran-war-20261223.htm).
+
+## 1-PRIOR. US-Iran Military Actions — DECEMBER 22 (DAY 300; GLOBALSECURITY DAY 298; CLOSURE DAY 297): AN IRGC CLAIM ON A US PATRIOT SITE; AN EIGHTH SHIP DISABLED
 
 **KUWAIT.** At ~00:56 local on 22 December (21:56 GMT 21 December) Kuwait's air defences engaged 'enemy missile and drone attacks'. The IRGC Aerospace Force then said it had fired surface-to-surface missiles at 'the site of a US Patriot battery' at Ali Al Salem, calling it retaliation for a failed US attack and airspace violation near Jask — an operation no US source has acknowledged. Kuwait reported interceptions only, no damage or casualties, and its Foreign Ministry condemned 'the repeated, illicit Iranian aggressions'. CENTCOM and the Pentagon made no comment on either claim.
 
@@ -11545,6 +11561,15 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 2. Israel-Iran Conflict
 
+### December 23 Update — Chemical Weapons a Shared Red Line; a Working Group; 'Twins on Iran'
+
+- **OUTCOME:** Eisenkot — 'Both Trump and I agree that Iran's chemical and nonconventional weapons are a threat that needs to be addressed'; a joint strategic working group on Iran (Nitzan Alon for Israel; Alon to Washington 'in the coming weeks').
+- **TRUMP ON EISENKOT:** 'the same as Bibi on Iran … like twins'; Netanyahu was 'certainly trying to sabotage the new government' (Axios).
+- **ISRAELI DOMESTIC:** Kan (single-source) — Defence Minister Liberman judged the 9 December strike-preparation order unlawful; Eisenkot seeks a parliamentary inquiry; IDF chief Zamir tells graduating pilots of possible 'important and decisive missions'.
+- **CASUALTIES:** no Iranian launch at Israel; 39 IDF soldiers and 23 civilians, unchanged.
+
+**Sources (December 23):** Axios (https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons); Times of Israel (https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump ; https://www.timesofisrael.com/liveblog-december-22-2026/); Iran International (https://www.iranintl.com/en/202612235142).
+
 ### December 22 Update — Eisenkot at Mar-a-Lago; 'I Know Nothing About That'
 
 - **MEETING:** Eisenkot and Trump met at Mar-a-Lago from ~17:00 ET — a ~30-minute one-on-one, then teams; a joint statement was streamed from ~18:05 ET, but its content and any strike decision were not published at compile; an Eisenkot–Hegseth meeting was to follow.
@@ -12008,6 +12033,15 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 3. Trump Administration Iran Policy
 
+### December 23 Update — 'No Immediate Plan at All'; 'Locked and Loaded'; Carlson vs Hegseth
+
+- **TRUMP:** 'we have no immediate plan at all'; a decision 'if they don't, you know, virtually surrender'; 'nothing urgent. Nothing quick … We are locked and loaded'; Iran has 'another week of oil left'.
+- **CARLSON vs HEGSETH:** Carlson — Hegseth pushed energy-infrastructure strikes 'before the Democratic Congress is sworn in on January 3'; Hegseth — 'completely false & a shameless smear'.
+- **CENTCOM:** no new action (175/8); no comment on Jask, the MQM-170 claim or 'US fighter escort'; a senior US military official told Channel 12 there was no December directive to prepare an imminent attack.
+- **CUBA:** Trump — no 'immediate situation', but 'if they have weapons of any kind, we'd probably do something'.
+
+**Sources (December 23):** ABC News (https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403); CNBC (https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html); Mediaite (https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/); GlobalSecurity Day 298 (https://www.globalsecurity.org/military/ops/iran-war-20261222.htm).
+
 ### December 22 Update — An Eighth Ship Disabled; Silence on Kuwait and Jask; Hegseth Summoned
 
 - **BLOCKADE:** a US aircraft disabled M/V Ken G (Panama) in the Gulf of Oman — 175 redirected / 8 disabled.
@@ -12460,6 +12494,14 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 4. Iran Nuclear Program Status
 
+### December 23 Update — Enrichment to 90% Named as a Trigger (One Report); No IAEA Datum
+
+- **RED LINES:** Channel 12 (single-source) — enrichment 'from 60 percent to 90%' and 'alternative routes to develop specialized warheads' among agreed triggers for military action.
+- **STOCKS:** IAEA-assessed 440.9 kg at 60% and 184.1 kg at 20%; no new IAEA statement; Tehran city council chair Chamran threatens NPT withdrawal if Grossi 'interfered excessively'.
+- **SAFADASHT:** Iran International documents (single-source) link chemist Reza Shahrabi Farahani to covert AEOI work and IRGC missile chemistry.
+
+**Sources (December 23):** Times of Israel (https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump); Iran International (https://www.iranintl.com/en/202612239717); GlobalSecurity Day 299 (https://www.globalsecurity.org/military/ops/iran-war-20261223.htm).
+
 ### December 22 Update — HEU at the Top of Israel's Agenda; No IAEA Datum
 
 - **HEU:** Eisenkot's office names the ~440 kg of highly enriched uranium and the nuclear programme as the priority over missiles.
@@ -12846,6 +12888,16 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 ---
 
 ## 5. Iran Internal Politics
+
+### December 23 Update — 'Pilgrims' and a 'Decisive and Harsh Response'; 65 Executions in a Month
+
+- **DHI QAR:** the IRGC calls all four dead 'Iranian pilgrims' and promises the US 'a decisive and harsh response'; no retaliatory act located.
+- **EXECUTIONS:** HRANA — at least 65 executions between 22 November and 21 December, 17 new death sentences.
+- **ENERGY:** offices shut 22 December for gas (third closure); ~130 mcm/d shortfall; no order for 23–24 December located.
+- **BUDGET:** the 1406 bill is before the Majlis; no headline figures published in English.
+- **SAFADASHT:** Fars and Tasnim call the 20 December killing an assassination.
+
+**Sources (December 23):** Al Jazeera liveblog (https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response); GlobalSecurity Day 299 (https://www.globalsecurity.org/military/ops/iran-war-20261223.htm); Iran International (https://www.iranintl.com/en/202612239717).
 
 ### December 22 Update — A Budget Submitted; Offices Shut a Third Time; 'Will Not Go Unanswered'
 
@@ -13300,6 +13352,14 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 
 ## 6. Russia as Nuclear Guarantor / Russia-Iran Relations
 
+### December 23 Update — A Truce Order Without the Black Sea; Drones Alleged at Prva Iskra
+
+- **TRUCE:** Russia's Defence Ministry ordered a halt from 00:01 MSK 24 December to 00:01 MSK 26 December along the line and 'across the entire territory of Ukraine', with no maritime wording; Peskov: 'we will abide by it … we will respond immediately'.
+- **SERBIA:** the NYT reports Western officials believe armed drones flew into Prva Iskra's TNT warehouses (GRU suspected, 'preliminary'); Russia's ambassador calls it 'speculation'.
+- **IRAN:** no new Russia–Iran contact recorded.
+
+**Sources (December 23):** Russian Defence Ministry (https://t.me/s/mod_russia); TASS (https://tass.com/politics/2240221); Kyiv Independent (https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/).
+
 ### December 22 Update — 'Categorically' Rejected: Moscow on Prva Iskra
 
 - **SERBIA:** Peskov — 'completely unfounded accusations … we categorically reject them'; the toll rises to 20.
@@ -13593,6 +13653,16 @@ Iran struck military and civilian targets across at least 9 countries plus Israe
 ---
 
 ## 7. Russia-Ukraine War Status (April 2026)
+
+### December 23 Update — A Barrage Before the Truce; the First Window Opens
+
+- **STRIKE:** Air Force — 36 Kh-101, 4 Kh-69, 243 drones and undisclosed ballistic missiles (Zelensky: 36 ballistic, 40 cruise, 'only a few' ballistic intercepted); targets included the Kyiv HPP dam (no damage reported).
+- **TOLL:** Kyiv 8 killed, 35+ injured (city military administration); 17 (AP) to 20+ (Al Jazeera) nationwide; ICRC office hit; Canada summons Russia's ambassador.
+- **TRUCE:** first 48-hour window from 21:01 UTC 23 December; Ukraine's text includes the Black Sea, Russia's does not; no violations claimed in the first hours; ~700 POW stage undated.
+- **FRONT:** GS 22 December final 105 (14th upward revision); DeepState 117,005.02 km² (+5.38, Bilohiria).
+- **DEEP STRIKES:** Domuzla (Pryazovske) and Oskil (Berezhanka) road bridges; Russia reports 852 drones overnight and a first missile over Lake Ladoga; Crimean Bridge rail still suspended.
+
+**Sources (December 23):** Ukrainian Air Force (https://t.me/s/kpszsu); Ukrinform (https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html); PBS/AP (https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine); General Staff (https://t.me/s/GeneralStaffZSU); DeepState (https://deepstatemap.live/api/history/1798062238/areas); Meduza (https://meduza.io/news/2026/12/23/v-leningradskoy-oblasti-sbili-ukrainskuyu-raketu-vpervye-za-vremya-voyny).
 
 ### December 22 Update — Missiles on Kyiv Before the Truce; Ukraine Hits Crimea's Rail Links
 
@@ -14665,6 +14735,15 @@ The July 1 war report card found **peace talks remain on hold** but the **US, Uk
 
 ## 8. US Military Industrial Capacity
 
+### December 23 Update — Special Pays Lapse in a Week; a 'Skinny' NDAA Floated; 888 Injured
+
+- **PAY:** 'No hazardous duty pay … may be paid after Dec. 31, 2026'; new-bonus and temporary BAH authorities lapse; HASC's Rogers urges a post-Christmas return — leaders silent.
+- **NDAA:** a 'skinny' January bill mainly for troop pay is floated; munitions authority waits.
+- **HEARINGS:** Pentagon attendance at Reed's 12 and 14 January hearings not yet confirmed.
+- **CASUALTIES:** DCAS 25 deaths, 888 injured, unchanged.
+
+**Sources (December 23):** Air & Space Forces Magazine (https://www.airandspaceforces.com/congress-faces-busy-january-with-oversight-hearings-ndaa-still-to-do/); GlobalSecurity Day 299 (https://www.globalsecurity.org/military/ops/iran-war-20261223.htm).
+
 ### December 22 Update — Hearings Called; Pay Lapses Ahead; 888 Injured
 
 - **HEARINGS:** Hegseth summoned for 12 January, Colby and Cooper for 14 January (Reed).
@@ -15051,6 +15130,15 @@ The July 1 war report card found **peace talks remain on hold** but the **US, Uk
 ---
 
 ## 9. Saudi Arabia-Iran Relations
+
+### December 23 Update — Silence on Uthmaniyah; Interceptions Toward Riyadh and the West
+
+- **SAUDI:** the coalition intercepted a cruise missile and drones toward the western region and Riyadh (22–23 December); no Saudi or Aramco word on the Houthi-claimed Uthmaniyah, Aramco Riyadh and Jizan hits.
+- **SANAA:** the 22 December Ahfad Bilal camp blast is disputed — Houthis blame a Saudi strike (17 killed), the Yemeni government a Houthi missile.
+- **JAZAN:** Marisks reports one seafarer killed aboard ELKA COSMOS on 20 December (single-source).
+- **IRAN:** no new Saudi–Iranian contact recorded.
+
+**Sources (December 23):** Saudi Gazette (https://saudigazette.com.sa/article/667178/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-and-drones-launched-toward-western-and-riyadh-regions); US News / Reuters (https://www.usnews.com/news/world/articles/2026-12-22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame); GlobalSecurity Day 299 (https://www.globalsecurity.org/military/ops/iran-war-20261223.htm).
 
 ### December 22 Update — Claims on Uthmaniyah and Aramco Riyadh; Coalition Hits Taiz
 
@@ -15702,6 +15790,14 @@ NO IRANIAN FIRE at a GCC host state for a fourth consecutive day; the IRGC's Sep
 ---
 
 ## 10. Houthi/Red Sea Situation
+
+### December 23 Update — A Disputed Camp Strike in Sanaa; Saree Warns Shipping Off Saudi Ports
+
+- **SANAA:** Houthi health ministry — 17 killed, 30 wounded at the Ahfad Bilal camp; government spokesman al-Nuzaily blames a Houthi ballistic missile from Dhamar; Reuters could not verify.
+- **WARNING:** Euronews reports Saree urged shipping companies to leave Saudi ports (snippet only).
+- **RED SEA:** no new Houthi attack on Red Sea shipping located; Jason Dunham and Gonzalez remain in the Red Sea (USNI 21 December).
+
+**Sources (December 23):** US News / Reuters (https://www.usnews.com/news/world/articles/2026-12-22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame); USNI News (https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026).
 
 ### December 22 Update — Coalition Retaliation in Taiz; Fresh Claims on Saudi Energy
 
@@ -16439,6 +16535,15 @@ The Houthis claimed responsibility for the missile attack on the **NCC Ghazal**,
 
 ## 11. NATO Developments
 
+### December 23 Update — Finland Fires Over Its Own Territory; Wadephul on the Bundeswehr
+
+- **FINLAND:** F/A-18s shot down an unidentified object that crossed the eastern border near Pihtipudas — the first engagement over Finnish territory since WWII; origin undetermined.
+- **GERMANY:** Wadephul — the Bundeswehr 'will be part of the solution' for Ukraine's security guarantees.
+- **CANADA:** summons Russia's ambassador after a building housing Canadian personnel in Kyiv was damaged.
+- **INDUSTRY (single-source, DeepState digest):** a Sweden–Germany TAURUS NEO MoU; Poland's PLN 200m border drone-detection contract.
+
+**Sources (December 23):** Kyiv Independent (https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/ ; https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/); Ukrinform (https://www.ukrinform.net/rubric-polytics/4198188-bundeswehr-to-be-part-of-ukraines-security-guarantees-wadephul-says.html).
+
 ### December 22 Update — Finland Joins NATO IAMD; Belarus Balloons Over Romania
 
 - **FINLAND:** joins NATO integrated air and missile defence from early 2027.
@@ -16877,6 +16982,16 @@ The incident is the most physically consequential of the growing series of NATO 
 ---
 
 ## 12. US-China Relations
+
+### December 23 Update — 'A Large-Scale Trade War, and Worse'; Record Gallium Fines
+
+- **S. 6088:** Trump to the WSJ — the chip restrictions could 'cause a large-scale trade war, and worse' and 'drive these stocks down very substantially'; unsigned, unvetoed.
+- **MOFCOM:** fines of ~¥445m on Shin-Etsu (Changting) and ~¥73.55m on Ganzhou Sande Rare Earth for unlicensed gallium exports; 'does not affect normal China–Japan trade'.
+- **MFA:** 'solemn position' on the chip bill; no Entity List countermeasure yet (MOFCOM briefs 24 December).
+- **TAIWAN:** PLA joint air-sea training 22 December (14 sorties) and 23 December (22 sorties); MND 17 sorties / 6 ships to 06:00 23 December.
+- **TRUCE:** lapses 10 January.
+
+**Sources (December 23):** MS NOW (https://www.ms.now/news/trump-ai-chip-export-law-veto); The Paper (https://thepaper.cn/newsDetail_forward_34768971); MFA (https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261223_12085118.html); Taiwan MND (https://www.mnd.gov.tw/en/News/PLAAct/88537).
 
 ### December 22 Update — The Entity List in the Register; 'Resolutely Take Countermeasures'
 
@@ -17800,6 +17915,13 @@ The **~30% effective China tariff holds,** but the **Section 122 10% global tari
 
 ## 13. Germany-Russia Relations
 
+### December 23 Update — Wadephul: European Forces 'Part of the Solution'
+
+- **GUARANTEES:** Germany's foreign minister says security guarantees for Ukraine are 'only meaningful if backed by military commitments', with the Bundeswehr part of them.
+- **RUSSIA:** no new German–Russian contact recorded.
+
+**Sources (December 23):** Ukrinform (https://www.ukrinform.net/rubric-polytics/4198188-bundeswehr-to-be-part-of-ukraines-security-guarantees-wadephul-says.html).
+
 ### December 22 Update — Merz: Peace 'Next Spring, but Probably Not in Winter'
 
 - **MERZ:** 'there might be a chance [for peace] next spring, but probably not in winter.'
@@ -18090,6 +18212,15 @@ The **~30% effective China tariff holds,** but the **Section 122 10% global tari
 ---
 
 ## 14. North Korea
+
+### December 23 Update — Quiet After the Japan Warning; a Monument in Kursk
+
+- **KCNA:** no new external statement after the 'preemptive new logic' warning to Japan; no comment on Lee–Trump.
+- **SPA:** still undated ('late December').
+- **LAUNCHES:** none since 16 December.
+- **RUSSIA:** Belousov's Kursk monument to North Korean war dead confirmed — 'shoulder to shoulder once again'; NK News reports the KN-30 used against Kharkiv from 2024 (single-source).
+
+**Sources (December 23):** Arab News / AFP (https://www.arabnews.com/world/russia-unveils-statue-for-north-korean-troops-fighting-kyiv-3017466); SBS (https://news.sbs.co.kr/english/article.do?news_id=N1008905679); NK News (https://www.nknews.org/2026/12/north-koreas-powerful-kn-30-missile-used-in-ukraine-as-early-as-2024-report/).
 
 ### December 22 Update — 'Preemptive New Logic' Aimed at Japan
 
@@ -18943,6 +19074,12 @@ No confirmed new missile launch was reported over **July 1-4,** but Pyongyang's 
 
 ## 15. Trump Third Term
 
+### December 23 Update — No New Development Recorded
+
+- **NO CHANGE:** no new third-term statement or filing located in the 23 December cycle.
+
+**Sources (December 23):** Search of the 23 December cycle (no item located).
+
 ### December 22 Update — No New Development Recorded
 
 - **TRUMP THIRD TERM:** no new development located for 22 December.
@@ -19228,6 +19365,15 @@ No confirmed new missile launch was reported over **July 1-4,** but Pyongyang's 
 ---
 
 ## 16. Venezuela — Operation Absolute Resolve and Aftermath
+
+### December 23 Update — Foro Penal 249; an Amicus Deadline for 28 December
+
+- **RELEASES:** Foro Penal — 249 since the 14 December pardons (≥94 pending); 2026 total 1,579 (El Nacional).
+- **MADURO:** Judge Torres reportedly admitted three amicus briefs and set 28 December for more (secondary; not verified on the docket).
+- **OIL:** no OFAC or Chevron action; Ruperti disputes a PDVSA debt (single-source).
+- **GRID LINK:** no Venezuelan fuel reached Cuba.
+
+**Sources (December 23):** Foro Penal (https://foropenal.com/articulo/foro-penal-contabiliza-249-excarcelaciones-de-presos-politicos-tras-indultos); El Nacional (https://www.elnacional.com/2026/12/foro-penal-eleva-a-249-la-cifra-de-presos-politicos-excarcelados-desde-el-anuncio-de-indulto/); Rio Times (https://riotimesonline.com/maduro-immunity-ruling-still-pending).
 
 ### December 22 Update — The Supreme Court Slips to January; Foro Penal Holds at 245
 
@@ -20027,6 +20173,16 @@ Venezuela's constitutional crisis deepened: experts and the NGO Acceso a la Just
 
 ## 17. Cuba — Cascading Crisis
 
+### December 23 Update — 'Weapons of Any Kind'; Training at Guantánamo; Above 1,600 MW Again
+
+- **TRUMP:** no 'immediate situation', but 'if they have weapons of any kind, we'd probably do something' — then 'nothing specific'.
+- **MILITARY:** Fox — Marine training at Guantánamo has begun; Miami Herald — the Hershel 'Woody' Williams left Mayport on 21 December, destination unlisted.
+- **REACTIONS:** Sheinbaum rejects any intervention; no MINREX reply located.
+- **GRID:** UNE 22 December actual 1,626 MW (forecast 1,490); 23 December forecast 1,627 MW; Mariel 5 down.
+- **FUEL:** no December tanker; elTOQUE 970.
+
+**Sources (December 23):** National Security Journal (https://nationalsecurityjournal.org/donald-trump-just-drew-his-red-line-on-cuba-if-it-has-weapons-of-any-kind-the-us-would-probably-do-something/); Fox News (https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension); Miami Herald via News Tribune (https://www.newstribune.com/news/2026/dec/23/us-military-holds-drills-near-guantanamo-pushback/); Cubadebate (http://www.cubadebate.cu/noticias/2026/12/23/une-estima-afectacion-de-1-627-mw-en-el-horario-pico-de-este-miercoles/).
+
 ### December 22 Update — Strike Planning Reported; Training at Guantánamo; the Deficit Widens Again
 
 - **NYT (anonymous officials):** stepped-up planning for possible strikes or covert operations against Cuban military targets, including its drone fleet; more surveillance flights; 'no final decisions'.
@@ -20707,6 +20863,15 @@ Cuba has now suffered its **fourth island-wide blackout of 2026**, leaving about
 
 ## 18. Colombia — Economic Emergency and US Pressure
 
+### December 23 Update — Two Police Killed in El Tambo; Drones on Tibú; No ELN Truce
+
+- **CAUCA:** officers Ingrid Julieth Daza López and Sebastián Libardo Espitia Jiménez shot dead in El Tambo; De la Espriella blames the Carlos Patiño front.
+- **CATATUMBO:** an ELN-attributed drone swarm hit the Tibú combat engineers battalion, no casualties (single-source).
+- **ELN:** no Christmas truce communiqué located.
+- **FISCAL:** the Ley de Rescate still awaits sanction.
+
+**Sources (December 23):** El Espectador (https://elespectador.com/judicial/dos-policias-murieron-en-ataque-atribuido-a-disidencias-contra-estacion-de-el-tambo-cauca); Noticaribe (https://noticaribe.co/atacan-con-drones-explosivos-el-batallon-de-tibu-en-el-catatumbo/); Portafolio (https://www.portafolio.co/economia/crecimiento/ley-de-rescate-del-gobierno-de-abelardo-de-la-espriella-pasa-a-sancion-presidencial-tras-aprobacion-del-congreso-508697).
+
 ### December 22 Update — Law Awaits Signature; No ELN Truce; a Bounty on 'Pablito'
 
 - **LEY DE RESCATE:** pending presidential sanction; no law number.
@@ -21240,6 +21405,16 @@ Colombia's president-elect **Abelardo de la Espriella** takes office on **August
 ---
 
 ## 19. Hormuz-Dependent Economies and the Widening Energy-Infrastructure War
+
+### December 23 Update — Brent $90.65; Ships Go Dark at the Hubs; Basra Hit Again
+
+- **PRICES:** Brent February $90.65 (−3.46%), WTI $81.29, HH $3.543, TTF ~€66.4, JKM $21.33 — the five-day run ended on Trump's 'no immediate plan'.
+- **INVENTORIES:** EIA — commercial crude +0.83m; SPR −3.661m (~259.4m, series low).
+- **HORMUZ:** hormuz.now 22 December final 8 (one outbound VLCC), 23 December 5P; stationary 309 (from 497) as AIS-silent ships rise to 158; Fujairah loadings 0.00.
+- **IRAQ:** three tankers hit off Basra; export halt disputed; Qatar names Iran over Al Shamal.
+- **ASIA:** Japan subsidy ¥17.2/L from 24 December; Korea's 14th cap due the night of 24 December; Pakistan LNG window 25–26 December.
+
+**Sources (December 23):** CNBC (https://www.cnbc.com/quotes/@LCO.1); Reuters via HuffPost (https://www.huffpost.com/entry/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran_n_6b2c071ce4b0a3316b85a085/amp); OGJ (https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl); hormuz.now (https://hormuz.now/ships); METI/ANRE (https://nenryo-teigakuhikisage.go.jp/current_graph.pdf).
 
 ### December 22 Update — Brent $93.90; the SPR at a 44-Year Low; Zero Outbound Confirmed
 
