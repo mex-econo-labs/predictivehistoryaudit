@@ -1,6 +1,6 @@
 # Geopolitical Briefing: State of the World as of January 1, 2027
 
-**Monthly scoring pass: December 1, 2026** — 983 predictions across 170 analysis files re-scored against the record through 30 November; 15 status changes, zero US ground troops in Iran on Day 278 (see §0).
+**Monthly scoring pass: January 1, 2027** — 983 predictions across 170 analysis files re-scored against the record through 31 December and the close of 2026; 9 status changes, zero US ground troops in Iran on every day of 2026 (see §0). — PRIOR PASS: December 1, 2026 — 983 predictions, 15 status changes, zero US ground troops on Day 278 (see §0-PRIOR).
 
 Compiled for evaluation of mid-2024 predictions. All information sourced from publicly available reporting through December 31, 2026. **Last updated: January 1, 2027** (**Day 310**, incorporating the **December 31** data cycle — project **Day 309**; GlobalSecurity's **Day 307**; **closure Day 306**; **ceasefire Day 268**, breached-not-cancelled — 2026 ENDS WITH ZERO US GROUND TROOPS IN IRAN; THE PRESIDENT: 'NO DECISIONS YET' ON RESUMING MAJOR COMBAT, A DECISION 'WITHIN DAYS' PER THE JERUSALEM POST, AIR OPTIONS ONLY; WORDING CORRECTION — NYT OFFICIALS SAY US AIRCRAFT HIT IRANIAN COASTAL SITES 'ALMOST EVERY OTHER DAY IN DECEMBER', SO 'NO STRIKE SINCE 17 NOVEMBER' MEANS NO ANNOUNCED STRIKE; >70 US DRONES LOST; ARAGHCHI 'READY FOR WAR'; VLCC AL FAYA HIT, 3 MISSING; JMIC: ALL 22 DECEMBER HORMUZ STRIKES WERE PROJECTILES; A HOUTHI BALLISTIC MISSILE INTERCEPTED OVER RIYADH; RECORD ADDITION — A US SOLDIER DIED 27 DECEMBER AFTER A JORDAN CRASH; BRENT +7% TO $90.33, +48.4% IN 2026; THE SECOND HOLIDAY TRUCE HALTS LONG-RANGE STRIKES ON UKRAINE FOR A DAY; POW DAY 2 350-FOR-350; DEEPSTATE 2026 NET +841 KM²; XI DROPS 'UNSTOPPABLE'; NO SECOND STRIKE ON CUBA. **Zero US ground troops in Iran, Day 309.**)
 
@@ -409,7 +409,50 @@ Compiled for evaluation of mid-2024 predictions. All information sourced from pu
 
 ---
 
-## 0. MONTHLY VERIFICATION PASS — DECEMBER 1, 2026: THREE MONTHS IN ONE PASS — THE MIDTERMS WERE HELD AND LOST, THE SIX-MONTH WINDOWS CLOSED, AND THE GROUND NEGATIVE HOLDS AT 278 DAYS
+## 0. MONTHLY VERIFICATION PASS — JANUARY 1, 2027: THE YEAR CLOSES — 2026 WINDOWS RESOLVE, THE FOURTH TRUMP–XI MEETING LANDS, AND THE GROUND NEGATIVE HOLDS FOR THE WHOLE CALENDAR YEAR
+
+This section records the **January 1 monthly re-scoring pass**. It supplements the Day 310 daily update above and covers **1–31 December 2026 plus the close of calendar 2026**. **Scope: 170 analysis files, 983 predictions re-reviewed; 360 received a dated January block; 9 changed status.** Post-pass distribution: 314 untested, 245 unfalsifiable, 197 partially_confirmed, 141 disconfirmed, 76 confirmed, 10 contested_unresolved (pre-pass: 315 untested, 245 unfalsifiable, 196 partially_confirmed, 142 disconfirmed, 75 confirmed, 10 contested_unresolved). `meta.last_scoring_date` is 2027-01-01 on all 170 files.
+
+### What Moved the Corpus
+
+- **The calendar closed.** Every prediction with an explicit 2026 window was scored on the full year. Three expired unmet — a 50-state National Guard deployment, a “massive” Japan–China conflict, a major US market crash (the **S&P 500 ended 2026 at 7,265.61, +6.1%**, its weakest year since 2022, after a ~10% November correction; Yahoo Finance, StockAnalysis, web-verified 1 January). One was met: **Xi attended the Miami G20 and dined with the President at Doral on 15 December**, the **fourth Trump–Xi meeting of 2026**.
+- **US–China rapprochement, on the record:** four leader meetings, the **trade truce extended to 10 July 2027** (Bessent/Greer, 23 December), Wang Yi's “historic, landmark year” — alongside the S. 6088 chip-controls package, 47 BIS Entity List additions and Beijing's Taiwan “red line”. civilization-end[1] moves to partially_confirmed, matching interview-x-6rTlI_Qw[7].
+- **A conditional rule, adopted to fix the inconsistency logged in December:** a claim of the form “if the US invades Iran, X will follow” has an unmet antecedent and is scored **untested**, not disconfirmed. Three claims moved on that basis; civilization-end[4] (North Korea opens a front “if America attacks Iran”) stays disconfirmed because the transcript's trigger is the war itself, which began 28 February.
+- **Record addition:** **Tulsi Gabbard resigned as Director of National Intelligence on 22 May 2026** (effective 30 June; NPR, CBS, PBS) — never logged by the daily cycle; it half-confirms the “Gabbard and Lutnick may be next” claim (Lutnick remains at Commerce).
+
+### The Ground Question at Year-End
+
+**Zero US ground troops in Iran or on any Iranian island on every day of 2026 — through Day 309 (31 December).** All 66 ground-invasion predictions carry a January block. December's amphibious movement was a **relief, not a build-up**: the Makin Island ARG/13th MEU arrived in CENTCOM (6–7 December, “scheduled deployment”) and relieved the Boxer ARG/11th MEU (USNI, 8 December), which left for the Indian Ocean, Thailand and the 7th Fleet. ~50,000 US troops remain in the region, sustained by reserve activations (WaPo, 26 December). The **30 December Mar-a-Lago meeting** (Vance, Rubio, Hegseth, Caine, Ratcliffe) weighed resuming major combat, strikes around the strait and Pickaxe Mountain — all air or naval; the President on 31 December: “No decisions yet.” US officials told the NYT (30 December) that aircraft hit Iranian coastal sites “almost every other day in December”; the last **announced** strike on Iranian territory remains Qeshm (17 November). Congress fought the war on paper — H.Con.Res. 126 passed the House 213–208 (10 December), the NDAA died over Iran-war limits — and a **Democratic Congress is seated 3 January 2027**. The draft rung is zero: Selective Service switched to automatic registration by website on 18 December, a registry change. The **28 December US air strike on Cuba** moved no ground-invasion prediction.
+
+### Status Changes
+
+**To disconfirmed (expired 2026 windows):**
+- **interview-x-_sfS1syt[8]** — *“There will be a major US market crash by the end of 2026.”* — **untested → disconfirmed.** The S&P 500 ended 2026 at 7,265.61, up 6.1% (weakest year since 2022); the deepest drawdown was November's ~10% correction — no bear market, no crash.
+- **interview-x-t5cnf8Dq[2]** — *“The National Guard will be deployed to all 50 states this year (2026).”* — **untested → disconfirmed.** The named 2026 window closed with no 50-state Guard deployment; the only Guard movement in December was abroad (DC Air National Guard F-16s forward to CENTCOM, 21 December) and reserve activations sustaining the ~50,000-strong regional presence.
+- **interview-x-t5cnf8Dq[7]** — *“A massive conflict will arise between Japan and China in 2026 over Taiwan and trade routes.”* — **untested → disconfirmed.** 2026 closed with friction but no Japan–China military clash, mobilisation or trade-route interdiction — Chinese coast-guard ships in the Senkaku contiguous zone on a record 358 days, Chinese air patrols aimed at Japan (2–4 December), gallium fines on Japanese-invested firms.
+
+**To confirmed:**
+- **interview-x-t5cnf8Dq[15]** — *“Trump and Xi are scheduled to meet four times in 2026.”* — **partially_confirmed → confirmed.** Xi attended the Miami G20 and dined with the President at Doral on 15 December — the fourth Trump–Xi meeting of 2026 after Beijing (14–15 May), Washington (23–25 September) and Shenzhen (18–19 November), the test the December pass set.
+
+**To partially_confirmed:**
+- **civilization-end[1]** — *“There will be a rapprochement between the US and China because both economies are dependent on each other.”* — **disconfirmed → partially_confirmed.** The 2025-era verdict was overtaken by 2026: four Trump–Xi meetings, the trade truce extended to 10 July 2027 (23 December), Wang Yi's 'historic, landmark year' — partial because chip controls (S. 6088, 47 BIS listings) and the Taiwan 'red line' persist; aligns with interview-x-6rTlI_Qw[7].
+- **interview-x-Wio--7_G[12]** — *“Tulsi Gabbard and Howard Lutnick may be the next advisors removed from Trump's inner circle after Vance was sidelined.”* — **untested → partially_confirmed.** Tulsi Gabbard announced her resignation as DNI on 22 May 2026 (NPR, CBS, PBS; effective 30 June), citing her husband's cancer amid reported Iran-war strains — a departure, not a documented removal; Howard Lutnick remains Commerce Secretary at year-end.
+
+**Disconfirmed → untested (conditional-rule consistency correction):**
+- **geo-strategy-08[5]** — *“If the US invades Iran, its troops will become trapped and effectively become hostages due to Iran's terrain and supply ”* — **disconfirmed → untested.** Consistency correction under the conditional rule — the claim is conditional on a US invasion that never occurred, so the trap has not been tested; parallel conditionals were already untested.
+- **geo-strategy-update-3[2]** — *“The Ayatollah wants to lure the US into Iran to destroy it — 'lure the great Satan into his lair.'”* — **disconfirmed → untested.** Consistency correction with the near-identical geo-strategy-7[6] (untested): the intent is unobservable and the 'destroy it' leg needs US forces in Iran; whether a lure worked is scored separately (geo-strategy-update-2[3], disconfirmed).
+- **interview-x-6tQRwlVs[3]** — *“Russia will capture Odessa once America sends ground troops to Iran.”* — **disconfirmed → untested.** Conditional-rule correction — the trigger (US ground troops in Iran) never occurred; Odesa remains Ukrainian, hit only from the air and sea.
+
+### Carried Forward
+
+- **Methodology logged for the February pass:** (a) open-ended 'the US will send ground troops into Iran' claims still carry mixed statuses — interview-x-VucFnjlc[0] and interview-x-iBNKzpAc[2] disconfirmed vs interview-x-obQsUn0G[0], interview-x-zSGyHWKI[1] and interview-x-rsi7cDRU[0] untested — none has an explicit 2026 window, so none was moved on events; (b) the two '2027 full-scale invasion' claims (interview-x-t5cnf8Dq[4], interview-x-VmsIZ6Wo[9]) carry partially_confirmed on the air-war half while their window only opens now; (c) interview-x-zSGyHWKI[7] (Kirk assassination as the invasion pretext) stays partially_confirmed with no invasion and no documented linkage; (d) interview-x-P_DHMUdO[2] (China 'no choice' but to buy US LNG) against China's 2026 LNG imports down 7.8%; (e) S. 6088 — law without signature or pocket veto — was unresolved at the 1 January deadline.
+- **Web re-check (1 January):** no US strike on Iran ordered; no KCNA New Year address located; nothing newer than the 31 December cycle otherwise. **Next pass: 1 February 2027.**
+
+*Monthly-pass sources: the daily record of this briefing (1–31 December 2026); Yahoo Finance and StockAnalysis (S&P 500 2026 close); NPR, CBS News and PBS NewsHour (Gabbard resignation, 22 May 2026); PRC MFA readout of the Doral dinner (16 December 2026); Axios and the New York Times (30–31 December 2026); USNI Fleet Tracker (8 December 2026); Kpler via Bloomberg/gCaptain (China LNG imports).*
+
+---
+
+## 0-PRIOR. MONTHLY VERIFICATION PASS — DECEMBER 1, 2026: THREE MONTHS IN ONE PASS — THE MIDTERMS WERE HELD AND LOST, THE SIX-MONTH WINDOWS CLOSED, AND THE GROUND NEGATIVE HOLDS AT 278 DAYS
 
 This section records the **December 1 monthly re-scoring pass**. It supplements the Day 279 daily update above. **The October 1 and November 1 passes never ran** (a session limit on 1 October, an expired login on 1 November), so this pass covers **1 September – 30 November 2026**. **Scope: 170 analysis files and 983 predictions re-reviewed; 349 predictions received a dated December block; 15 changed status.** Post-pass distribution: 315 untested, 245 unfalsifiable, 196 partially_confirmed, 142 disconfirmed, 75 confirmed, 10 contested_unresolved. Every file's `meta.last_scoring_date` is now 2026-12-01.
 
@@ -460,7 +503,7 @@ This section records the **December 1 monthly re-scoring pass**. It supplements 
 
 ---
 
-## 0-PRIOR. MONTHLY VERIFICATION PASS — SEPTEMBER 1, 2026: THE GROUND NEGATIVE HOLDS AT 187 DAYS AND IS NOW CONFIRMED FROM INSIDE THE PENTAGON RATHER THAN INFERRED FROM OUTSIDE IT — AT THE COST OF A CORRECTION THIS BRIEFING OWES ON THE COMPOSITION OF THE FORCE ALREADY IN THEATRE
+## 0-PRIOR-2. MONTHLY VERIFICATION PASS — SEPTEMBER 1, 2026: THE GROUND NEGATIVE HOLDS AT 187 DAYS AND IS NOW CONFIRMED FROM INSIDE THE PENTAGON RATHER THAN INFERRED FROM OUTSIDE IT — AT THE COST OF A CORRECTION THIS BRIEFING OWES ON THE COMPOSITION OF THE FORCE ALREADY IN THEATRE
 
 This section records the **September 1 monthly re-scoring pass**: what was re-checked against sources outside the daily cycle, what changed, what did not, and what this briefing got wrong. It supplements — it does not replace — the Day 187 daily update above. **Scope of the pass: 171 analysis files and 983 predictions re-reviewed; 134 predictions received a dated September block; two changed status.**
 
@@ -517,7 +560,7 @@ Russia's **Ministry of Defence** said the armed forces *“have begun preparatio
 
 *Monthly-pass sources: Council on Foreign Relations Global Conflict Tracker (re-checked September 1, 2026); The Washington Post (Secretary of Defense Orders Book, August 14 edition); Al Jazeera (six-month “In numbers,” August 28, 2026; live blogs August 30-31); Reuters; Associated Press; Washington Times; Newsweek; Forbes; The Hill; Yahoo News; Jerusalem Post; Mediaite; CNBC; CBS News; CNN; Kpler; UKMTO; Windward; straits.live; TradingEconomics; HRANA; UN Special Rapporteur on Iran; Amnesty International; Human Rights Watch; NPR; Gulf News; World Bank; Oxford Economics; International Maritime Organization; Military.com; Task & Purpose; Britannica; Al Arabiya/Asharq Al-Awsat (Israel-Lebanon); Times of Israel; Times LIVE; Meir Amit Intelligence and Terrorism Information Center; Business Today; Outlook India; South China Morning Post; FDD Overnight Brief; Snopes; CNN Politics (Selective Service); Friends Committee on National Legislation. Web-verified September 1, 2026.*
 
-## 0-PRIOR-2. MONTHLY VERIFICATION PASS — AUGUST 1, 2026: INDEPENDENT SOURCING CONVERGES WITH THE DAILY RECORD, AND ON THE GROUND QUESTION IT CONVERGES HARD
+## 0-PRIOR-3. MONTHLY VERIFICATION PASS — AUGUST 1, 2026: INDEPENDENT SOURCING CONVERGES WITH THE DAILY RECORD, AND ON THE GROUND QUESTION IT CONVERGES HARD
 
 This section records the August 1 monthly re-scoring pass: what was checked against sources outside the daily cycle, what changed, and what did not. It supplements — it does not replace — the Day 156 daily update above.
 
